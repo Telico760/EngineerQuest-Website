@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Watersheds · Engineer Quest studio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 31% 40%,#0c202c,#060e16 68%);color:#dde5da;font:16px/1.5 system-ui;min-height:100vh;display:grid;place-items:center}
+main{width:min(1480px,97%);display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,32%);align-items:center;gap:2vw;padding:2vh 2vw}article{padding:1.5em 0}canvas{touch-action:none;width:100%;display:block;cursor:grab;aspect-ratio:1;outline-color:#a5cbca}canvas:active{cursor:grabbing}h1{font:normal clamp(38px,4.6vw,74px)/1 Georgia,serif;margin:.35em 0}p{color:#b1c1c3}strong{color:#d7eadf}small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.17em;color:#e5bf7a}button,select{background:#14262e;color:#deece4;border:1px solid #51656a;border-radius:5px;padding:8px 12px;font:inherit;cursor:pointer}button:hover,select:hover{border-color:#d6c683}button[aria-pressed=true]{background:#a5d4c6;color:#142126}
+label,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}label span{min-width:81px}select,input{flex:1;accent-color:#a5d4c6}section{border-block:1px solid #344247;padding:7px 0;margin:22px 0}output{font-size:14px;color:#c5e3d1}figure{margin:0;position:relative}figcaption{padding:3px 0;background:rgba(6,14,22,.82);position:absolute;text-align:center;bottom:0;width:100%;font:14px ui-monospace,monospace;color:#b2c8c7}a{color:#a5d4c6}.hint{font-size:14px}#load{color:#eac581}
+@media(max-width:830px){main{display:block;padding:12px;max-width:590px}article{padding:0}canvas{max-height:58vh;width:auto;max-width:100%;margin:auto}figcaption{font-size:12px}h1{font-size:40px}}
+</style>
+<main>
+<figure><canvas width="896" height="896" id="globe" tabindex="0" aria-label="Rotatable concept planet. Arrow keys rotate. Zoom using the slider."></canvas><figcaption id="coords">Building a watershed map…</figcaption></figure>
+<article>
+<small>Engineer Quest &nbsp; / &nbsp; Art study 02</small>
+<h1>Watersheds</h1>
+<p>A possible world beyond the academy. Follow a mountain range inland, switch to <strong>Drainage</strong> and trace its rivers back to the sea.</p>
+<section>
+<label><span>Map</span><select id="mode"><option>Natural colour</option><option>Drainage</option><option>Relief</option></select></label>
+<label><span>Zoom</span><input id="zoom" type="range" min="1" max="3.5" step=".05" value="1"></label>
+<label><span>Sunlight</span><input id="sun" type="range" min="-80" max="80" step="1" value="-34"></label>
+<div class="row"><button id="cloud" aria-pressed="true">Clouds</button><button id="play" aria-pressed="false">Drift</button><button id="home">Reset</button></div>
+<output id="legend">Drag to turn the globe, or focus it and use arrow keys.</output>
+</section>
+<small>Proposed scale &nbsp; / &nbsp; 6,371 km radius</small>
+<p class="hint">At this scale, each equatorial sample covers about 26 km across. The entire playable basin fits inside a fraction of one sample. These coastlines, lakes and weather patterns are exploratory. No settlements or game data are mapped here.</p>
+<button id="save" disabled>Save flat map ↓</button>
+</article></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), canvas=$('globe'), ctx=canvas.getContext('2d'), SIZE=canvas.width;
+const pi=Math.PI, {sin,cos,abs,pow,sqrt,asin,atan2,floor,min,max}=Math;
+const W=1536,H=W/2,N=W*H,F=n=>new Float32Array(n),saturate=t=>max(0,min(t,1)),smooth=t=>t*t*(3-2*t),mix=(a,b,t)=>a+(b-a)*t;
+const elev=F(N),rain=F(N),clouds=F(N),rivers=F(N),lakes=F(N),albedo=new Uint8ClampedArray(3*N);
+let seed=4419;
+function random(){seed=(1664525*seed+1013904223)>>>0;return seed/4294967296}
+const lookup=F(262144);for(let i=0;i<lookup.length;i++)lookup[i]=random()*2-1;
+function v(x,y,z){return lookup[(x&63)+((y&63)<<6)+((z&63)<<12)]}
+function noise(x,y,z){
+ const i=floor(x),j=floor(y),k=floor(z),u=smooth(x-i),w=smooth(y-j),f=smooth(z-k);
+ return mix(mix(mix(v(i,j,k),v(i+1,j,k),u),mix(v(i,j+1,k),v(i+1,j+1,k),u),w),mix(mix(v(i,j,k+1),v(i+1,j,k+1),u),mix(v(i,j+1,k+1),v(i+1,j+1,k+1),u),w),f)
+}
+function fb(x,y,z,n){let a=.61,t=0;for(let k=0;k<n;k++){t+=a*noise(x,y,z);a*=.54;const x1=x*1.97+.64*y+.4,y1=y*1.97-.64*x+5;x=x1;y=y1;z=z*2.07+6.4}return t}
+function generate(){
+ for(let j=0;j<H;j++){
+  const p=(j+.5)*pi/H-pi/2,co=cos(p),z=sin(p);
+  for(let i=0;i<W;i++){
+   const q=(i+.5)*2*pi/W,x=cos(q)*co,y=sin(q)*co,b=j*W+i;
+   const a=2.58*x+.6*fb(4*y,4*z,4*x,4),c=2.58*y+.6*fb(4*z,4*x,4*y,4),e=2.58*z+.39*fb(4*x,4*z,4*y,4);
+   const mass=fb(a+4,c-1,e-10,8)-.127;
+   const fault=1-abs(fb(1.9*a+3,1.9*c,1.9*e,7)),high=fb(a*6,c*6,e*6,6);
+   elev[b]=mass+.42*pow(fault,8)*saturate(mass*6)*(.65+high)+.025*high;
+   rain[b]=saturate(.55+.29*cos(p*7)+fb(a*2+20,c*2,e,5)*.85);
+   const flow=fb(x*9,y*9,z*13,4),storm=fb(12*x+flow,12*y-flow,z*20+sin(x*8)*.55,7);
+   clouds[b]=smooth(saturate((storm+.5*flow+.10*cos(p*13)-.16)*1.68));
+  }
+ }
+ // Seed the sea margin. Visit lower spill elevations first, accumulating runoff in reverse discovery order.
+ const seen=new Uint8Array(N),spill=F(N),heap=new Int32Array(N+1),parent=new Int32Array(N),order=new Int32Array(N);let n=0,p=0;
+ const E=i=>i%W===W-1?i-W+1:i+1,L=i=>i%W===0?i+W-1:i-1;
+ function push(i){
+  let k=++n;while(k>1&&spill[heap[k>>1]]>spill[i]){heap[k]=heap[k>>1];k>>=1}heap[k]=i;
+ }
+ for(let i=0;i<N;i++)if(elev[i]<=0){
+  seen[i]=1;
+  if(elev[E(i)]>0||elev[L(i)]>0||elev[i-W]>0||elev[i+W]>0)push(i)
+ }
+ function visit(i,u){
+  if(i<0||i>=N||seen[i])return;
+  seen[i]=1;spill[i]=max(elev[i],spill[u]);lakes[i]=spill[i]-elev[i];parent[i]=u;order[p++]=i;
+  rivers[i]=(.2+rain[i])*sin((floor(i/W)+.5)*pi/H);push(i)
+ }
+ while(n){
+  const i=heap[1],end=heap[n--];let k=1;
+  while(2*k<=n){let j=2*k;if(j<n&&spill[heap[j+1]]<spill[heap[j]])j++;if(spill[heap[j]]>=spill[end])break;heap[k]=heap[j];k=j}heap[k]=end;
+  const l=L(i),r=E(i);visit(i+W,i);visit(l,i);visit(i-W,i);visit(r,i);visit(l-W,i);visit(l+W,i);visit(r+W,i);visit(r-W,i)
+ }
+ for(let j=p-1;j>=0;j--){let i=order[j];rivers[parent[i]]+=rivers[i]}
+}
+function paint(){
+ const mode=$('mode').selectedIndex
+ for(let i=0;i<N;i++){
+  const h=elev[i],lat=abs(floor(i/W)/H-.5)*2;
+  const relief=1+.48*Math.tanh(((elev[i%W?i-1:i+W-1]-h)+(elev[max(i-W,0)]-h))*15)
+  let r,g,b;
+  if(h<=0){
+   const depth=1/(1-h*27);
+   r=6+27*depth;g=22+121*depth;b=48+105*depth
+  }else{
+   const m=rain[i],lt=pow(saturate((h-.19)*2),1.5);
+   r=mix(mix(197,33,m),143,lt);g=mix(mix(154,85,m),135,lt);b=mix(mix(87,56,m),120,lt);
+   if(mode===2){r=114+124*h;g=133+74*h;b=84+107*h}
+   if(mode===1){r=65+86*h;g=71+82*h;b=65+74*h}
+   r*=relief;g*=relief;b*=relief;
+   const lake=lakes[i]>.044, f=lake?1:saturate((rivers[i]-(mode===1?19:74))/(mode===1?37:180))
+   if(mode!==2){r=mix(r,mode===1?72:29,f);g=mix(g,mode===1?226:110,f);b=mix(b,mode===1?229:133,f)}
+  }
+  const snow=smooth(saturate((lat*.87+max(h,0)*1.06-.739+.042*rain[i])*8));
+  albedo[3*i]=mix(r,220*relief,snow);albedo[3*i+1]=mix(g,226*relief,snow);albedo[3*i+2]=mix(b,233*relief,snow)
+ }
+}
+const img=ctx.createImageData(SIZE,SIZE);let lon=-.6,tilt=-.18,spin=0,drift=false,overcast=true,dirty=true;
+let uv=new Int32Array(SIZE*SIZE),norm=F(SIZE*SIZE),xnorm=F(SIZE*SIZE),offset=new Int32Array(H)
+function geometry(){
+ const z=Number($('zoom').value),radius=SIZE*.438*z,ct=cos(tilt),st=sin(tilt);
+ for(let j=0;j<SIZE;j++){
+  const y=(j-SIZE/2)/radius;
+  for(let i=0;i<SIZE;i++){
+   let k=j*SIZE+i,x=(i-SIZE/2)/radius,d=1-y*y-x*x;
+   xnorm[k]=x;norm[k]=d>0?sqrt(d):d;
+   if(d<=0)continue;
+   const t=floor((asin(max(-1,min(1,y*ct+norm[k]*st)))/pi+.5)*H);
+   uv[k]=min(H-1,t)*W+(floor(atan2(x,norm[k]*ct-y*st)*W/(2*pi))+W)%W
+  }
+ }
+ dirty=false
+}
+function render(){
+ if(dirty)geometry();
+ const showCloud=overcast&&$('mode').selectedIndex===0,pixels=img.data,solar=+$('sun').value*pi/180,sx=sin(solar),sz=cos(solar),shift=(floor(lon*W/(2*pi))%W+W)%W;
+ for(let i=0;i<H;i++)offset[i]=floor(spin*(.5+.38*cos(i/H*pi*6)))%W;
+ for(let k=0;k<uv.length;k++){
+  const z=norm[k],x=xnorm[k],ii=k*4;
+  if(z<=0){pixels[ii]=72;pixels[ii+1]=168;pixels[ii+2]=232;pixels[ii+3]=126*Math.exp(z*33);continue}
+  const base=uv[k]-uv[k]%W,a=base+(uv[k]%W+shift)%W,b=a*3;
+  const cloud=showCloud?clouds[base+((a+offset[base/W])%W)]*.82:0;
+  const s=(z*sz+x*sx-(floor(k/SIZE)-SIZE*.5)/SIZE*.34),lit=.082+1.09*sqrt(saturate(s));
+  const rim=pow(1-z,3.1)*(.29+.71*lit),spec=elev[a]<0?83*pow(saturate(z*cos(solar/2)+x*sin(solar/2)),72):0;
+  pixels[ii]=(mix(albedo[b]+spec,244,cloud)*lit)+65*rim;
+  pixels[ii+1]=(mix(albedo[b+1]+spec,246,cloud)*lit)+122*rim;
+  pixels[ii+2]=(mix(albedo[b+2]+spec,252,cloud)*lit)+213*rim+8;
+  pixels[ii+3]=255
+ }
+ ctx.putImageData(img,0,0)
+ const lng=((lon*180/pi)%360+540)%360-180,lat=-tilt*180/pi;
+ $('coords').textContent=Math.abs(lat).toFixed(1)+'° '+(lat>=0?'N':'S')+'   ·   '+Math.abs(lng).toFixed(1)+'° '+(lng>=0?'E':'W')+'   ·   '+Number($('zoom').value).toFixed(2)+'×'
+}
+function change(){
+ $('legend').textContent=['Drag to turn the globe, or focus it and use arrow keys.','Cyan marks depressions and rivers with larger catchments.','Light ridges mark high terrain. Blue shelves trace the coasts.'][$('mode').selectedIndex];
+ $('cloud').disabled=$('mode').selectedIndex!==0;paint();render()
+}
+let prev=0;
+function run(t){
+ if(!drift)return;
+ if(t-prev>60){let dt=min(.2,(t-prev)/1000);prev=t;spin+=dt*18;lon+=dt*.064;render()}
+ requestAnimationFrame(run)
+}
+function reset(){drift=false;$('play').setAttribute('aria-pressed','false');$('zoom').value='1';$('sun').value='-34';$('mode').selectedIndex=0;tilt=-.18;lon=-.6;spin=0;overcast=true;$('cloud').setAttribute('aria-pressed','true');dirty=true;change()}
+function turn(dx,dy){const f=+ $('zoom').value;lon-=dx/f;tilt=max(-pi/2,min(pi/2,tilt-dy/f));dirty=true;render()}
+function init(){
+ generate();reset();$('save').disabled=false;
+ $('mode').onchange=change;$('home').onclick=reset;
+ $('sun').oninput=render;$('zoom').oninput=()=>{dirty=true;render()};
+ $('play').onclick=()=>{drift=!drift;$('play').setAttribute('aria-pressed',String(drift));if(drift)requestAnimationFrame(run)}
+ $('cloud').onclick=()=>{overcast=!overcast;$('cloud').setAttribute('aria-pressed',String(overcast));render()}
+ $('save').onclick=()=>{
+ const out=document.createElement('canvas');out.width=W;out.height=H;
+ const c=out.getContext('2d'),pixels=c.createImageData(W,H);
+ for(let i=0;i<N;i++){for(let j=0;j<3;j++)pixels.data[4*i+j]=albedo[i*3+j];pixels.data[4*i+3]=255}
+ c.putImageData(pixels,0,0);let a=document.createElement('a');a.href=out.toDataURL();a.download='Watersheds-'+['natural','drainage','relief'][$('mode').selectedIndex]+'.png';a.click()};
+ canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);canvas.style.cursor='grabbing'};
+ canvas.onlostpointercapture=()=>canvas.style.cursor='grab';
+ canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId))turn(e.movementX*2.36/canvas.clientWidth,e.movementY*2.36/canvas.clientWidth)};
+ canvas.onkeydown=e=>{if(!e.key.startsWith('Arrow'))return;e.preventDefault();turn(e.key==='ArrowLeft'?.16:e.key==='ArrowRight'?-.16:0,e.key==='ArrowUp'?.16:e.key==='ArrowDown'?-.16:0)}
+}
+setTimeout(init,60)
+</script></html>

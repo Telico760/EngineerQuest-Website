@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineer Quest · Chronicles of the Core</title><meta name="description" content="A fantasy action RPG in development. Watch The Names We Carry, explore the playtest archive and follow the roadmap.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="chronicle.js"></script><script defer src="site.js"></script></head>
+<body><a class="skip" href="#game">Skip to the game</a>
+<header id="top"><nav><a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a><div class="links"><a href="#game">The game</a><a href="#fitting">Characters</a><a href="#updates">Updates</a><a href="#roadmap">Roadmap</a><a href="#gallery">Gallery</a></div><a class="latest" href="#updates">Playtest 13</a></nav></header>
+<main>
+<section class="hero" aria-label="Engineer Quest">
+<img id="key" src="assets/study-dunlin.webp" fetchpriority="high" alt="A student looking across the valley towards Dunlin Academy">
+<div class="wrap"><div class="heroText">
+<div class="over line">Fantasy action RPG &nbsp; · &nbsp; In development</div>
+<h1>Engineer Quest</h1><div class="sub">Chronicles of the Core</div>
+<p>You remember dying at your workbench. A bell wakes you in a hall of stone. On the academy roll, you find your own signature. Twice.</p>
+<div class="ctas"><button class="gold" id="play"><svg width="15" height="17" viewBox="0 0 14 16" fill="currentColor" aria-hidden="true"><path d="M1 0v16l13-8Z"/></svg> Watch trailer</button><a class="outline" href="#fitting">Explore characters</a></div></div>
+<div class="slideRow"><div id="slides" aria-label="Concept art selection"></div><span id="credit" aria-live="polite">Concept art &nbsp; / &nbsp; Dunlin from the ridge</span></div></div></section>
+<section class="wrap intro" id="game"><div><div class="over line">The game</div><h2>A student of two lives</h2>
+<p>At Dunlin, two dispatch riders are missing. At Redoubt, the wounded need a road to the river. Each academy blames the other for the blockade. How far will you travel from the last lamp before the sun goes down?</p>
+<p>Practice a counter in the court, ask a professor how to bind a ward, or go straight to the guild. Engineering lessons are optional. On the road, follow a deer for your field guide or follow a patrol into trouble.</p></div>
+<div class="image"><img src="assets/battle-guard.webp" alt="A student guarding with a shield in the training court"><small>Playtest 13 &nbsp; · &nbsp; In-engine review</small></div>
+<div class="stats"><div><strong>Solo</strong>Current playtest</div><div><strong>Two</strong>Rival academies</div><div><strong>Nine</strong>Playable ancestries</div><div><strong>Twelve</strong>Starting classes</div></div></section>
+<section class="wrap" id="fitting">
+ <div class="over line">Character studies &nbsp; · &nbsp; Fourth review</div>
+ <div class="tailor-title"><h2>The names we carry</h2><a href="#studies">Earlier studies</a></div>
+ <p>Meet the nine peoples of the valley. Compare each new design with the same ancestry in Playtest 13 and the last two versions of the separate Godot prototype.</p>
+ <div class="wardrobe-options">
+  <label for="fit-list">Ancestry <select id="fit-list"></select></label>
+  <div class="compare-switch" id="fit-toggle" aria-label="Choose character"></div>
+  <div class="compare-switch" id="view-toggle" aria-label="Choose view"></div>
+ </div>
+ <div class="wardrobe-panels">
+  <figure><figcaption>Concept art</figcaption><a id="sheet-link" target="_blank" rel="noopener"><span id="plate"><img id="sheet" alt="Adult character turnaround"></span></a></figure>
+  <figure><figcaption>Playtest 13</figcaption><a id="live-full" target="_blank" rel="noopener"><img id="live-shot" alt="Current playtest"></a></figure>
+  <figure><figcaption>Previous fit</figcaption><a id="previous-full" target="_blank" rel="noopener"><img id="previous-shot" alt="Previous fit"></a></figure>
+  <figure><figcaption id="fit-label">Latest study</figcaption><a id="fit-full" target="_blank" rel="noopener"><img id="fit-shot" alt="Current design"></a><video id="fit-clip" controls loop playsinline muted preload="none" hidden></video></figure>
+ </div>
+ <div class="tailor-foot"><span id="fit-info" aria-live="polite"></span>
+ <div id="quarters" aria-label="Match a turn angle"><button data-frame="0">Front</button><button data-frame="12">Left</button><button data-frame="24">Back</button><button data-frame="36">Right</button></div>
+ <a id="open-sheet" target="_blank" rel="noopener">Full concept sheet</a></div>
+ <p id="wear-note"></p>
+ <p class="art-caption">Concepts are AI-generated design targets. Both adults share the same playtest comparison. The separate viewer tests all twelve starting kits. Select an angle to pause the turn at that view.</p>
+</section>
+<section id="studies" class="wrap">
+ <div class="over line">Studio journal &nbsp; · &nbsp; 21 December 2026</div>
+ <h2>In the court at Dunlin</h2>
+ <p>Watch the two Human portraits from the third art review. The guard, classroom and river clips are from the previous art review. The game is still Playtest 13.</p>
+ <div id="study-options" aria-label="Choose a study"></div>
+ <div class="compare-switch" id="compare-source" aria-label="Compare with"></div>
+ <div class="versus">
+ <figure><figcaption id="shot-label">Playtest 13 &nbsp; / &nbsp; Godot capture</figcaption><a id="shot-link" href="assets/portrait-human.webp" target="_blank" rel="noopener"><img id="shot" loading="lazy" src="assets/portrait-human.webp" alt="Human Warrior in the academy"></a></figure>
+ <figure><figcaption>Revised design &nbsp; / &nbsp; Blender</figcaption><video id="proof" muted playsinline loop controls preload="none" poster="assets/proof-three-woman.webp" src="assets/proof-three-woman.mp4" aria-label="Woman listening study"></video></figure>
+ </div>
+ <div class="studyline"><div aria-live="polite"><h3 id="study-title"></h3><p id="study-copy"></p></div><a id="study-full" class="outline" href="assets/proof-three-woman.webp" target="_blank" rel="noopener">Open still</a></div>
+</section>
+<section class="wrap extras" aria-label="Fitting and combat studies">
+ <details id="violence"><summary>Mature combat study <span>Contains blood and creature dismemberment</span></summary>
+ <p>An isolated sword strike tests a scaled tail, the direction of the spray and blood pooling on stone. This effect has no live damage rules. The general trailer leaves it out.</p>
+ <div class="versus"><figure><figcaption>Playtest 13 &nbsp; / &nbsp; Training hit</figcaption><img alt="Sword striking a practice target" loading="lazy" src="assets/battle-sword-contact.webp"></figure><figure><figcaption>Blender &nbsp; / &nbsp; Creature effect</figcaption><div id="impact-slot"></div></figure></div>
+ </details>
+ </section>
+<section id="updates" class="band"><div class="wrap"><div class="over line">Development log</div><h2>From the archives</h2><p>Private builds and design milestones, newest first. Select a chapter for its notes.</p><div id="history"></div></div></section>
+<section class="wrap" id="roadmap"><div class="over line">What’s next</div><h2>Development roadmap</h2><p>Playtest entries describe the current build. Designs are studies. Plans and long-term goals may change and have no release dates.</p>
+<div class="toolbar"><div id="filters"></div><input type="search" id="search" placeholder="Search the roadmap" aria-label="Search the roadmap"></div>
+<div aria-live="polite" id="count"></div><div id="work"></div><div class="experiment"><div><div class="over line">Interactive design study</div><h3>How rivers shape a world</h3><p>Turn a fictional planet, follow its watersheds and see where mountains divide the flow. This experiment explores continental scale outside the playable region.</p><a class="outline" href="planet.html" target="_blank" rel="noopener">Explore the globe</a></div><img src="assets/planet.webp" alt="Preview of the experimental globe" loading="lazy"></div></section>
+<section id="gallery" class="band"><div class="wrap"><div class="over line">Field notes</div><h2>The realm in pictures</h2>
+<div id="choices"></div><p id="explain"></p><div id="pictures"></div></div></section>
+<section class="wrap" id="profile"><div class="over line">Game profile</div><h2>Chronicles of the Core</h2>
+<div class="about"><p>Engineer Quest is a third-person fantasy action RPG in development for PC. The latest private playtest is <i>Market Roads</i>. Public access, pricing and a release date are undecided.</p><div>
+<details><summary>Can I play as a woman?</summary><p>The design calls for both female and male adults across all nine playable ancestries and twelve starting classes. The fitting room tests these combinations outside the current build. Character creation and saved games still need integration.</p></details>
+<details><summary>Can two people play together?</summary><p>The playtest is single-player. Optional two-player local split-screen is planned. Cross-platform parties and a persistent online world are longer-term research topics.</p></details>
+<details><summary>How big is the world?</summary><p>The academies are 2.54 km apart in the current region. Planetary scale is an ambition for future research.</p></details>
+<details><summary>Will there be an Early Access release?</summary><p>Steam Early Access, a standalone launch and crowdfunding are options being evaluated. There is no live store page or fundraising link here.</p></details>
+<details><summary>What am I seeing in the images?</summary><p>The cover and concept gallery use AI-generated design studies. The latest trailer identifies offline Blender scenes and Godot captures on screen. The gameplay gallery includes staged review cameras. The fitting room uses a separate Godot prototype. The project uses AI assistance for development, writing and visual exploration.</p></details>
+</div></div></section>
+</main><footer><div class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a><span id="date"></span><a href="#top">Back to top</a></div></footer>
+<dialog aria-label="Media viewer"><div class="viewer"><button id="close" aria-label="Close viewer">×</button><div id="media"></div><div id="under"></div></div></dialog>
+</body></html>
