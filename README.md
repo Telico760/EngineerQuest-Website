@@ -1,20 +1,14 @@
-# Engineer Quest · Chronicles of the Core
+# Engineer Quest · War of the Hollow Throne
 
-[Visit the website](https://telico760.github.io/EngineerQuest-Website/) · [Character gallery](https://telico760.github.io/EngineerQuest-Website/#fitting) · [Development roadmap](https://telico760.github.io/EngineerQuest-Website/#roadmap)
+[Explore Avarren](https://telico760.github.io/EngineerQuest-Website/) · [Create a hero preview](https://telico760.github.io/EngineerQuest-Website/#origins) · [Development journal](https://telico760.github.io/EngineerQuest-Website/#journal) · [Earlier playtest archive](https://telico760.github.io/EngineerQuest-Website/archive.html)
 
-This repository hosts the public website for Engineer Quest, a fantasy action RPG in development. The character gallery labels artwork, prototype footage and playtest captures separately.
+A public story proposal for a fantasy RPG. The illustrations and six-panel board show art direction. The character preview combines two origins, eighteen races, forty specializations and three factions. The historical trailer and gallery describe earlier work. There is no downloadable game here.
 
-## Publishing changes
+## Publishing
 
-GitHub Pages publishes the `docs/` directory after pushes to `main`. No local build is required. Open **Actions** to check the Pages deployment.
+GitHub Pages publishes `docs/` automatically after pushes to `main`. Check [Actions](https://github.com/Telico760/EngineerQuest-Website/actions) for the status. No build step or API key is required.
 
-- Update the development log and roadmap in `docs/chronicle.js`.
-- Edit page structure in `docs/index.html`, styling in `docs/style.css` and interactions in `docs/site.js`.
-- Use relative links so the site works under `/EngineerQuest-Website/`.
-- Keep the public web trailer, poster and captions in sync. Add a specific filename to `.gitignore` as an exception when approving new web media.
-
-Everything committed to this repository is public, including files outside the Pages directory. Keep game files, original artwork, internal notes and unapproved media out of this repository.
-
-## Local preview
-
-Run `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs` from this repository and visit [the local site](http://127.0.0.1:8000/).
+- Edit the current landing page in `docs/index.html`, `realm.css`, and `realm.js`. The public combination data in `codex.js` comes from an approved subset of writing. Preserve array order for existing shared character links.
+- The previous site lives in `docs/archive.html` with its own styles, chronology and interactions. Keep the legacy anchor redirects and relative paths.
+- Preview with `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`, then open [localhost](http://127.0.0.1:8000/). Try a shared path and the archive on a phone-width screen.
+- Everything committed here is public. Keep the game, source art, research, endings, account data and internal documents outside this repository. Only add reviewed web files to the explicit exceptions in `.gitignore`.

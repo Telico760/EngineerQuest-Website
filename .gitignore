@@ -4,6 +4,7 @@
 !/docs/
 !/docs/.nojekyll
 !/docs/assets/
+!/docs/archive.html
 !/docs/assets/afternoon.webp
 !/docs/assets/animal-deer.webp
 !/docs/assets/atelier-cobalt.webp
@@ -15,6 +16,10 @@
 !/docs/assets/atelier-orc.webp
 !/docs/assets/atelier-vampire.webp
 !/docs/assets/atelier-werewolf.webp
+!/docs/assets/avarren-banners.webp
+!/docs/assets/avarren-guild.webp
+!/docs/assets/avarren-origins.webp
+!/docs/assets/avarren-realm.webp
 !/docs/assets/battle-guard.webp
 !/docs/assets/battle-sword-contact.webp
 !/docs/assets/battle-wand-release.webp
@@ -173,8 +178,11 @@
 !/docs/assets/web.mp4
 !/docs/assets/world-atlas.webp
 !/docs/chronicle.js
+!/docs/codex.js
 !/docs/index.html
 !/docs/mark.svg
 !/docs/planet.html
+!/docs/realm.css
+!/docs/realm.js
 !/docs/site.js
 !/docs/style.css

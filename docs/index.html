@@ -1,84 +1,66 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Engineer Quest · Chronicles of the Core</title><meta name="description" content="A fantasy action RPG in development. Watch The Names We Carry, explore the playtest archive and follow the roadmap.">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="chronicle.js"></script><script defer src="site.js"></script>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Engineer Quest · War of the Hollow Throne</title>
+<meta name="description" content="Explore Avarren, a proposed fantasy world for Engineer Quest. Meet three warring powers, choose a hero’s path and see the opening storyboard.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="realm.css">
+<script defer src="codex.js"></script><script defer src="realm.js"></script>
+
 <link rel="canonical" href="https://telico760.github.io/EngineerQuest-Website/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://telico760.github.io/EngineerQuest-Website/">
-<meta property="og:title" content="Engineer Quest · Chronicles of the Core">
-<meta property="og:description" content="A fantasy action RPG in development. Watch The Names We Carry, explore the playtest archive and follow the roadmap.">
-<meta property="og:image" content="https://telico760.github.io/EngineerQuest-Website/assets/poster.jpg">
-<meta property="og:image:alt" content="The Names We Carry, an Engineer Quest development trailer">
+<meta property="og:title" content="Engineer Quest · War of the Hollow Throne">
+<meta property="og:description" content="Explore Avarren, a proposed fantasy world for Engineer Quest. Meet three warring powers, choose a hero’s path and see the opening storyboard.">
+<meta property="og:image" content="https://telico760.github.io/EngineerQuest-Website/assets/avarren-realm.webp">
+<meta property="og:image:alt" content="Avarren, a mountain kingdom in War of the Hollow Throne">
 <meta name="twitter:card" content="summary_large_image">
 </head>
-<body><a class="skip" href="#game">Skip to the game</a>
-<header id="top"><nav><a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a><div class="links"><a href="#game">The game</a><a href="#fitting">Characters</a><a href="#updates">Updates</a><a href="#roadmap">Roadmap</a><a href="#gallery">Gallery</a></div><a class="latest" href="#updates">Playtest 13</a></nav></header>
-<main>
-<section class="hero" aria-label="Engineer Quest">
-<img id="key" src="assets/study-dunlin.webp" fetchpriority="high" alt="A student looking across the valley towards Dunlin Academy">
-<div class="wrap"><div class="heroText">
-<div class="over line">Fantasy action RPG &nbsp; · &nbsp; In development</div>
-<h1>Engineer Quest</h1><div class="sub">Chronicles of the Core</div>
-<p>You remember dying at your workbench. A bell wakes you in a hall of stone. On the academy roll, you find your own signature. Twice.</p>
-<div class="ctas"><button class="gold" id="play"><svg width="15" height="17" viewBox="0 0 14 16" fill="currentColor" aria-hidden="true"><path d="M1 0v16l13-8Z"/></svg> Watch trailer</button><a class="outline" href="#fitting">Explore characters</a></div></div>
-<div class="slideRow"><div id="slides" aria-label="Concept art selection"></div><span id="credit" aria-live="polite">Concept art &nbsp; / &nbsp; Dunlin from the ridge</span></div></div></section>
-<section class="wrap intro" id="game"><div><div class="over line">The game</div><h2>A student of two lives</h2>
-<p>At Dunlin, two dispatch riders are missing. At Redoubt, the wounded need a road to the river. Each academy blames the other for the blockade. How far will you travel from the last lamp before the sun goes down?</p>
-<p>Practice a counter in the court, ask a professor how to bind a ward, or go straight to the guild. Engineering lessons are optional. On the road, follow a deer for your field guide or follow a patrol into trouble.</p></div>
-<div class="image"><img src="assets/battle-guard.webp" alt="A student guarding with a shield in the training court"><small>Playtest 13 &nbsp; · &nbsp; In-engine review</small></div>
-<div class="stats"><div><strong>Solo</strong>Current playtest</div><div><strong>Two</strong>Rival academies</div><div><strong>Nine</strong>Playable ancestries</div><div><strong>Twelve</strong>Starting classes</div></div></section>
-<section class="wrap" id="fitting">
- <div class="over line">Character studies &nbsp; · &nbsp; Fourth review</div>
- <div class="tailor-title"><h2>The names we carry</h2><a href="#studies">Earlier studies</a></div>
- <p>Meet the nine peoples of the valley. Compare each new design with the same ancestry in Playtest 13 and the last two versions of the separate Godot prototype.</p>
- <div class="wardrobe-options">
-  <label for="fit-list">Ancestry <select id="fit-list"></select></label>
-  <div class="compare-switch" id="fit-toggle" aria-label="Choose character"></div>
-  <div class="compare-switch" id="view-toggle" aria-label="Choose view"></div>
- </div>
- <div class="wardrobe-panels">
-  <figure><figcaption>Concept art</figcaption><a id="sheet-link" target="_blank" rel="noopener"><span id="plate"><img id="sheet" alt="Adult character turnaround"></span></a></figure>
-  <figure><figcaption>Playtest 13</figcaption><a id="live-full" target="_blank" rel="noopener"><img id="live-shot" alt="Current playtest"></a></figure>
-  <figure><figcaption>Previous fit</figcaption><a id="previous-full" target="_blank" rel="noopener"><img id="previous-shot" alt="Previous fit"></a></figure>
-  <figure><figcaption id="fit-label">Latest study</figcaption><a id="fit-full" target="_blank" rel="noopener"><img id="fit-shot" alt="Current design"></a><video id="fit-clip" controls loop playsinline muted preload="none" hidden></video></figure>
- </div>
- <div class="tailor-foot"><span id="fit-info" aria-live="polite"></span>
- <div id="quarters" aria-label="Match a turn angle"><button data-frame="0">Front</button><button data-frame="12">Left</button><button data-frame="24">Back</button><button data-frame="36">Right</button></div>
- <a id="open-sheet" target="_blank" rel="noopener">Full concept sheet</a></div>
- <p id="wear-note"></p>
- <p class="art-caption">Concepts are AI-generated design targets. Both adults share the same playtest comparison. The separate viewer tests all twelve starting kits. Select an angle to pause the turn at that view.</p>
+<body>
+<a class="skip" href="#story">Skip to story</a>
+<header><nav><a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a><div><a href="#war">Factions</a><a href="#origins">Heroes</a><a href="#guilds">Guilds</a><a href="#board">Storyboard</a><a href="#journal">Journal</a></div><a href="archive.html" class="archive">Playtest archive ↗</a></nav></header>
+<main id="top">
+<section class="hero">
+<img src="assets/avarren-realm.webp" alt="Two adventurers look out over the castle of Valcrest and a dragon circling the ruined frontier." fetchpriority="high">
+<div class="wrap"><div class="kicker">Engineer Quest　 /　 World reveal</div>
+<h1>War of the<br>Hollow Throne</h1>
+<p>An army of the dead is climbing out of a buried capital. Three powers are racing to decide who gets to command it.</p>
+<div class="cta"><a href="#origins" class="primary">Explore your hero</a><a href="#story">Read the story ↓</a></div></div>
+<a class="credit" href="assets/avarren-realm.webp">Valcrest　 /　 Concept art ↗</a>
 </section>
-<section id="studies" class="wrap">
- <div class="over line">Studio journal &nbsp; · &nbsp; 21 December 2026</div>
- <h2>In the court at Dunlin</h2>
- <p>Watch the two Human portraits from the third art review. The guard, classroom and river clips are from the previous art review. The game is still Playtest 13.</p>
- <div id="study-options" aria-label="Choose a study"></div>
- <div class="compare-switch" id="compare-source" aria-label="Compare with"></div>
- <div class="versus">
- <figure><figcaption id="shot-label">Playtest 13 &nbsp; / &nbsp; Godot capture</figcaption><a id="shot-link" href="assets/portrait-human.webp" target="_blank" rel="noopener"><img id="shot" loading="lazy" src="assets/portrait-human.webp" alt="Human Warrior in the academy"></a></figure>
- <figure><figcaption>Revised design &nbsp; / &nbsp; Blender</figcaption><video id="proof" muted playsinline loop controls preload="none" poster="assets/proof-three-woman.webp" src="assets/proof-three-woman.mp4" aria-label="Woman listening study"></video></figure>
- </div>
- <div class="studyline"><div aria-live="polite"><h3 id="study-title"></h3><p id="study-copy"></p></div><a id="study-full" class="outline" href="assets/proof-three-woman.webp" target="_blank" rel="noopener">Open still</a></div>
+<div class="notice">Story &amp; art proposal　 ·　 In development　 ·　 No playable update</div>
+<section id="story" class="wrap chapter">
+<div><div class="kicker">I　 /　 The second summons</div><h2>Sixty years ago,<br>the heroes won.</h2></div>
+<div><p>Heroes summoned from Earth fought beside the people of Avarren. As King Malrec fell, he dragged his city underground. Thousands went with him.</p>
+<p>Tonight, a commuter steps through a golden doorway into the Argent Academy. A local apprentice sees a lost brother marching outside its walls. The school is under siege, and the knight leading the attack died defending it.</p>
+<a class="link" href="#board">See how the two stories meet →</a></div>
 </section>
-<section class="wrap extras" aria-label="Fitting and combat studies">
- <details id="violence"><summary>Mature combat study <span>Contains blood and creature dismemberment</span></summary>
- <p>An isolated sword strike tests a scaled tail, the direction of the spray and blood pooling on stone. This effect has no live damage rules. The general trailer leaves it out.</p>
- <div class="versus"><figure><figcaption>Playtest 13 &nbsp; / &nbsp; Training hit</figcaption><img alt="Sword striking a practice target" loading="lazy" src="assets/battle-sword-contact.webp"></figure><figure><figcaption>Blender &nbsp; / &nbsp; Creature effect</figcaption><div id="impact-slot"></div></figure></div>
- </details>
- </section>
-<section id="updates" class="band"><div class="wrap"><div class="over line">Development log</div><h2>From the archives</h2><p>Private builds and design milestones, newest first. Select a chapter for its notes.</p><div id="history"></div></div></section>
-<section class="wrap" id="roadmap"><div class="over line">What’s next</div><h2>Development roadmap</h2><p>Playtest entries describe the current build. Designs are studies. Plans and long-term goals may change and have no release dates.</p>
-<div class="toolbar"><div id="filters"></div><input type="search" id="search" placeholder="Search the roadmap" aria-label="Search the roadmap"></div>
-<div aria-live="polite" id="count"></div><div id="work"></div><div class="experiment"><div><div class="over line">Interactive design study</div><h3>How rivers shape a world</h3><p>Turn a fictional planet, follow its watersheds and see where mountains divide the flow. This experiment explores continental scale outside the playable region.</p><a class="outline" href="planet.html" target="_blank" rel="noopener">Explore the globe</a></div><img src="assets/planet.webp" alt="Preview of the experimental globe" loading="lazy"></div></section>
-<section id="gallery" class="band"><div class="wrap"><div class="over line">Field notes</div><h2>The realm in pictures</h2>
-<div id="choices"></div><p id="explain"></p><div id="pictures"></div></div></section>
-<section class="wrap" id="profile"><div class="over line">Game profile</div><h2>Chronicles of the Core</h2>
-<div class="about"><p>Engineer Quest is a third-person fantasy action RPG in development for PC. The latest private playtest is <i>Market Roads</i>. Public access, pricing and a release date are undecided.</p><div>
-<details><summary>Can I play as a woman?</summary><p>The design calls for both female and male adults across all nine playable ancestries and twelve starting classes. The fitting room tests these combinations outside the current build. Character creation and saved games still need integration.</p></details>
-<details><summary>Can two people play together?</summary><p>The playtest is single-player. Optional two-player local split-screen is planned. Cross-platform parties and a persistent online world are longer-term research topics.</p></details>
-<details><summary>How big is the world?</summary><p>The academies are 2.54 km apart in the current region. Planetary scale is an ambition for future research.</p></details>
-<details><summary>Will there be an Early Access release?</summary><p>Steam Early Access, a standalone launch and crowdfunding are options being evaluated. There is no live store page or fundraising link here.</p></details>
-<details><summary>What am I seeing in the images?</summary><p>The cover and concept gallery use AI-generated design studies. The latest trailer identifies offline Blender scenes and Godot captures on screen. The gameplay gallery includes staged review cameras. The fitting room uses a separate Godot prototype. The project uses AI assistance for development, writing and visual exploration.</p></details>
-</div></div></section>
-</main><footer><div class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a><span id="date"></span><a href="#top">Back to top</a></div></footer>
-<dialog aria-label="Media viewer"><div class="viewer"><button id="close" aria-label="Close viewer">×</button><div id="media"></div><div id="under"></div></div></dialog>
-</body></html>
+<section class="dark" id="war"><a href="assets/avarren-banners.webp"><img class="panorama" loading="lazy" alt="At Frostspine Pass an Orc, a Human and a Cobalt fight beneath the stag, wolf and crescent." src="assets/avarren-banners.webp"></a>
+<div class="wrap section"><div class="kicker">II　 /　 The war for Avarren</div><h2>Three claims to a kingdom</h2>
+<div id="houses"></div><p class="fine">Each banner welcomes every race and profession. Enlistment changes your orders, allies and access to the front.</p></div></section>
+<section id="origins" class="wrap section"><div class="kicker">III　 /　 Character concepts</div>
+<h2>Who answers the summons?</h2><p>Try a combination from the story proposal. Choose your own allegiance, whether you’re a newcomer or a native of Avarren.</p>
+<div class="builder"><form id="build" onsubmit="return false">
+<label class="full">Origin<select id="from"><option value="summoned">Summoned from Earth</option><option value="native">Born in Avarren</option></select></label>
+<label>Race<select id="race"></select></label><label>Faction<select id="side"></select></label>
+<label>Class<select id="job"></select></label><label>Subclass<select id="path"></select></label>
+<button type="button" id="roll">Try another hero　 ↻</button><button type="button" id="share">Copy this path</button><small role="status" id="copied"></small>
+</form><div id="result" aria-live="polite"></div></div>
+<p class="fine">18 races · 20 classes · 40 subclasses · 3 factions · 2 origins. Each path combines authored story fragments. Choices here create a preview, never a game save.</p>
+</section>
+<section id="guilds" class="dark chapter"><a href="assets/avarren-guild.webp"><img src="assets/avarren-guild.webp" loading="lazy" alt="A Kitsune bard bargains with a Goblin trader in a crowded guildhall."></a>
+<div><div class="kicker">IV　 /　 The guilds</div><h2>A living between wars</h2><p>At Greymantle’s guild tables, enemies still need one another. Pick a trade to see a proposal for your first day.</p>
+<label>Guild<select id="guild"><option>Adventurers’ Guild</option><option>Mercers’ Guild</option><option>Forge Union</option><option>Healers’ Chapter</option><option>Veiled Archive</option></select></label>
+<p id="task" aria-live="polite"></p><div class="purse"><b>12 copper</b> to a silver　 ·　 <b>20 silver</b> to a gold</div><p class="fine">One silver from a supervised outing could buy broth for 3 copper and a bunk for 6, with 3 left for breakfast.</p></div></section>
+<section class="wrap section" id="board"><div class="kicker">V　 /　 Visual development</div><h2>Two sides of a doorway</h2>
+<p>From a railway platform to an academy of magic. This opening study follows one possible pair of heroes before the fighting reaches the gates.</p>
+<a href="assets/avarren-origins.webp"><img class="sheet" src="assets/avarren-origins.webp" alt="Six-panel concept storyboard of a commuter from Earth meeting a local Elf at the Argent Academy." loading="lazy"></a>
+<p class="fine">AI-generated concept art and storyboard. Select any illustration to view it at full size. These are visual targets for discussion.</p></section>
+<section id="journal" class="dark"><div class="wrap section"><div class="kicker">VI　 /　 Development journal</div><h2>From the studio</h2>
+<article><time datetime="2026-12-22">22 Dec 2026</time><div><h3>War of the Hollow Throne</h3><p>New story and world design. The writing pass covers three possible endings, 15 quest givers, 15 adversaries and 10 merchants. The character explorer and opening storyboard are ready for review.</p></div></article>
+<article><span>Next review</span><div><h3>From academy to mountain pass</h3><p>Compare the two openings, the siege at Greymantle and the cost of reaching the buried city. Check that every faction has a solo route. Shared choices for two local players are still a design proposal.</p></div></article>
+<article><span>Longer term</span><div><h3>Playing together</h3><p>Cross-platform play, a shared online world and larger regions remain research goals. There is no announced release date or public build.</p></div></article>
+<article><time datetime="2026-12-21">21 Dec 2026</time><div><h3>Previous development archive</h3><p>Earlier character studies, the old trailer and Playtest 13 remain available as historical material. Their story and footage predate Avarren.</p><a class="link" href="archive.html#updates">Earlier development log →</a>　<a class="link" href="archive.html#fitting">Character archive →</a></div></article>
+</div></section>
+</main><footer class="wrap"><a href="#top">Engineer Quest　 ↑</a><a href="archive.html#roadmap">Historical roadmap ↗</a></footer></body></html>
