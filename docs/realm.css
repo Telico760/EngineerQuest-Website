@@ -176,3 +176,28 @@ form{grid-template-columns:1fr}
 .bar.fine{font-size:.79rem}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+
+/* Field dispatch */
+.navlinks{gap:clamp(12px,1.65vw,30px)}
+.navlinks a{white-space:nowrap}
+.dispatch{display:grid;grid-template-columns: .88fr 1.42fr;gap:5%;align-items:center}
+.dispatch>*{min-width:0}
+.dispatch h2{font-size:clamp(2.6rem,4.3vw,4.6rem);text-wrap:balance}
+.dispatch .premise{color:var(--ivory);font:clamp(1.23rem,1.52vw,1.48rem)/1.48 var(--serif)}
+#field-image{display:block;border:1px solid #97815e}
+#places{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+#places button{padding:9px 3px;font-size:.85rem}
+#places button[aria-pressed=true]{background:#243338;border-color:var(--gold);color:var(--gold)}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:4.5%;padding:2rem 0 1.9rem;border-block:1px solid var(--rule);margin:3.25rem 0 1.4rem}
+.routes h3{margin:0 0 .65em}
+.routes p{font-size:.96rem}
+.routes .link{margin-top:0}
+#film-link{white-space:nowrap}
+@media(min-width:1051px) and (max-width:1199px){.navlinks{gap:13px;font-size:.83rem}}
+@media(max-width:950px){
+ .dispatch,.routes{grid-template-columns:1fr;gap:26px}
+ .dispatch h2{font-size:clamp(2.65rem,7vw,4rem)}
+ .routes{margin-top:2rem}
+}
+@media(max-width:700px){.navlinks{gap:19px}}
+@media(max-width:520px){#places{grid-template-columns:repeat(2,1fr)}}

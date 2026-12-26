@@ -1,5 +1,5 @@
 const $=q=>document.querySelector(q),el=(tag,txt)=>{let a=document.createElement(tag); if(txt)a.textContent=txt;return a}
-const {milestones,work,gallery,updated}=window.CHRONICLE
+const {milestones,work,gallery,updated,latest,peoples}=window.CHRONICLE
 const photo=(name,alt)=>{let img=el('img');img.alt=alt;img.src='assets/'+name+'.webp';img.loading='lazy';return img}
 function choices(target,items,onSelect,initial=0){
  const frag=$(target)
@@ -7,12 +7,25 @@ function choices(target,items,onSelect,initial=0){
  b.setAttribute('aria-pressed',i===initial);b.onclick=()=>{for(let x of frag.children)x.setAttribute('aria-pressed',x===b);onSelect(i)}
  frag.append(b)})
 }
+let pairIndex=0
+const pairOptions=$('#pair-options')
+function showPair(i){
+ pairIndex=i
+ const name=peoples[i],image=$('#pair-image')
+ image.src='assets/last-window/pairs/'+name.toLowerCase()+'.webp'
+ image.alt=name+' man and woman in the character preview'
+ $('#pair-full').href=image.src
+ $('#pair-label').textContent=String(i+1).padStart(2,'0')+' / '+peoples.length+' · '+name
+}
+choices('#pair-options',peoples,showPair)
+$('#pair-prev').onclick=()=>pairOptions.children[(pairIndex+peoples.length-1)%peoples.length].click()
+$('#pair-next').onclick=()=>pairOptions.children[(pairIndex+1)%peoples.length].click()
 const studies=gallery.filter(g=>g[0].startsWith('study-'))
 choices('#slides',studies.map(g=>g[1]),i=>{let [src,alt]=studies[i];$('#key').src='assets/'+src+'.webp';$('#key').alt=alt;$('#credit').textContent='Concept art  /  '+alt})
 for(const [id,date,title,src,...notes] of milestones){
  let d=el('details'),s=el('summary'),a=el('article'),t=el('div')
  d.id='entry-'+id;d.open=id===milestones[0][0]
- s.append(el('time',date),el('span',title),el('small',/^P\d/.test(id)?'Playtest '+id.slice(1):id.startsWith('ART')?'Art study':'Archive'))
+ s.append(el('time',date),el('span',title),el('small',id==='WINDOW'?'Playtest':/^P\d/.test(id)?'Playtest '+id.slice(1):id.startsWith('ART')?'Art study':'Archive'))
  if(src)a.append(photo(src,title+' development study'))
  for(const n of notes)t.append(el('p',n))
  a.append(t);d.append(s,a);$('#history').append(d)
@@ -31,7 +44,12 @@ function showWork(){
 }
 choices('#filters',filters,i=>{status=filters[i];showWork()});$('#search').oninput=showWork;showWork()
 const dlg=$('dialog'),media=$('#media'),under=$('#under')
-let pics=[],index=0,concept=false
+const collections=[
+ ['The Last Window',latest,'Five views from the private Linux playtest. These in-engine captures include staged scenes. Choose a frame to enlarge it.'],
+ ['Earlier playtests',gallery.filter(g=>!studies.includes(g)),'Market Roads in an earlier build. Some locations, characters and menus have changed.'],
+ ['Concept art',studies,'AI-generated concepts for the landscapes of Avarren. These illustrations explore possible settings.']
+]
+let pics=[],index=0,collection=0
 function display(i){
  index=(i+pics.length)%pics.length
  let [src,label]=pics[index],img=photo(src,label);img.loading='eager';media.replaceChildren(img)
@@ -40,16 +58,16 @@ function display(i){
  prev.onclick=()=>display(index-1);next.onclick=()=>display(index+1)
  under.replaceChildren(prev,labelEl,next);dlg.showModal()
  }
- $('#under span').textContent=label+' · '+(concept?'Concept art':'Market Roads')
+ $('#under span').textContent=label+' · '+collections[collection][0]
 }
 function galleryTab(i){
- concept=Boolean(i)
- pics=concept?studies:gallery.filter(g=>!studies.includes(g))
- $('#explain').textContent=concept?'AI-generated concept studies for future art direction. These scenes are outside the playable build.':'Market Roads captures, including staged in-engine views. Choose a frame to enlarge it.'
+ collection=i
+ pics=collections[i][1]
+ $('#explain').textContent=collections[i][2]
  $('#pictures').replaceChildren()
  pics.forEach(([file,title],i)=>{let b=el('button');b.append(photo(file,''),document.createTextNode(title));b.onclick=()=>display(i);$('#pictures').append(b)})
 }
-choices('#choices',['Market Roads','Concept art'],galleryTab);galleryTab(0)
+choices('#choices',collections.map(item=>item[0]),galleryTab);galleryTab(0)
 $('#close').onclick=()=>dlg.close()
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
 dlg.onclose=()=>{media.replaceChildren();under.replaceChildren()}
@@ -127,7 +145,7 @@ function showFit(){
  $('#live-full').href=$('#live-shot').src='assets/portrait-'+kind+'.webp'
  $('#previous-full').href=$('#previous-shot').src='assets/prior-'+person+face+'.webp'
  $('#fit-full').href=$('#fit-shot').src=src+face+'.webp'
- $('#fit-label').textContent=['New outfit','New portrait','Full turn','Action · '+actions[i]][viewIndex]
+ $('#fit-label').textContent=['Outfit study','Portrait study','Full turn','Action · '+actions[i]][viewIndex]
  $('#fit-info').textContent=$('#fit-shot').alt=fits[i]+(bodyIndex?' man':' woman')+' · '+roles[i]+' · Study IV'
  $('#wear-note').textContent=bodyIndex?'Look for the jawline, brow, shoulders and the way the belt moves against the hips. The equipment follows the hand sockets during each rehearsal.':'A short pleated skirt moves over a fitted, embroidered underlayer. '+(kind==='werewolf'?'The legs keep their natural fur. ':'Gold bands edge the thigh-high stockings. ')+'Watch the hem respond to the crosswind in the action clip.'
  v.setAttribute('aria-label',$('#fit-info').textContent)

@@ -1,6 +1,18 @@
 window.CHRONICLE = {
   updated: "2026-12-26",
+  peoples: ["Human", "Elf", "Dwarf", "Cobalt", "Orc", "Goblin", "Demon", "Vampire", "Werewolf", "Dragonkin", "Kitsune", "Dryad", "Giantkin", "Harpy", "Revenant", "Sileth", "Myri", "Kilnborn"],
+  latest: [
+    ["last-window/pier","Shipwright Row at the Ashen Pier"],
+    ["last-window/cart","The Heron cart at Greywind"],
+    ["last-window/snow","Snow at Rimewatch"],
+    ["last-window/seal","The Squall seal"],
+    ["last-window/city","Inside Dunlin Academy"]
+  ],
   milestones: [
+    ["WINDOW", "26 Dec 2026", "The Last Window", "last-window/pier",
+      "Seven households kept their windows lit when the lower town went under. The survivors still row out to light them. Yesterday someone inside asked for her front door back.",
+      "Ride to the Ashen Pier and ask Corren about the windows. Find the white heron, then follow the landing to the red wheel. Return after dark to see what your choice meant for one family.",
+      "Regional weather now shapes combat and travel. Listen for the change in the score as you leave town and for a familiar melody at the winch."],
     ["VALLEY", "26 Dec 2026", "One journey through the valley", "afternoon",
       "War of the Hollow Throne grows out of Market Roads. The market, academy courts, river crossings and hunting grounds share one playable landscape.",
       "The field guide pairs the Xbox layout with keyboard, mouse and touch controls. Select a starting class to match the buttons to its three actions."],
@@ -15,17 +27,23 @@ window.CHRONICLE = {
       "The first market route began with a trapper’s order. Follow tracks to the river, record an animal or hunt it, then return to trade. Along the way, use the atlas to find services and mark the road home."]
   ],
   work: [
+    ["WINDOW", "Playtest", "Story", "Raise the door at Shipwright Row", "Take the caravan to the Ashen Pier. Follow The Last Window from the inn card. Read the letter carefully. Your answer stays with this character."],
+    ["HERON", "Playtest", "Trade", "Mend a Heron cart", "Each of seven carts carries two spare bars of black iron. Use one to mend the axle and earn two extra crowns on future freight deliveries to that inn."],
+    ["WEATHER", "Playtest", "Weather", "Follow the storm", "Check the forecast for your arrival before boarding a wagon. Try a Squall seal in rain or a Rime seal in mist or snow."],
+    ["FORGE", "Playtest", "Blacksmithing", "Fit a seal", "Inspect your weapon in Equipment. Try four reusable seals and two consumable coatings across twelve starting classes."],
+    ["GUARD", "Playtest", "Combat", "Break a guard", "Build pressure with your primary attack. Strike when the enemy is Open. A Warrior can time a guard to send a projectile back."],
+    ["KIN", "Playtest", "Characters", "Choose a lineage", "The eighteen peoples of Avarren have 36 playable character models and 54 outfit combinations. Outfit changes preserve class and attack reach."],
     ["TRADE", "Playtest", "Trade", "Fill an order", "Compare prices, buy materials, take a daily order or commission a recipe. Check recent events for the receipt."],
     ["LIFE", "Playtest", "Wildlife", "Read the tracks", "Follow tracks to the water. Record an animal in the field guide or hunt it."],
     ["COMBAT", "Playtest", "Combat", "Practice under the arches", "Roll forward, evade to one side or use the three abilities of your starting class."],
     ["MAP", "Playtest", "Travel", "Mark the road home", "Find shops, place a marker and travel between stops you have already visited."],
     ["NIGHT", "Playtest", "Travel", "After the last lamp", "Watch the light over the river at dusk. Hunters roam the valley after dark."],
-    ["COAST", "Design", "Terrain", "From Widow’s Cut to the Sable Coast", "Under test. The valley of Drowned Silver links a flooded port to a high snow crest. A traveler coming through the North Gate should be able to follow the pale seam of ore to the water without opening the map."],
+    ["COAST", "Playtest", "Terrain", "Walk to the Sable Coast", "Travel from the North Gate through Widow’s Cut to Drowned Quay. The market and the coast share a single playable region."],
     ["FACES", "Design", "Characters", "Study an expression", "Watch the courier and the guard turn toward a sound. Compare each portrait with its first pass."],
     ["CLOTH", "Design", "Characters", "Check a moving outfit", "Follow the hem and belt in motion and check the grip of a weapon at each angle."],
     ["WATER", "Design", "Terrain", "Follow the water", "Explore a possible continent by switching the globe between drainage and relief views."],
-    ["TRAVEL", "Planned", "Transport", "Cross the next pass", "Explore ways to connect distant settlements by horse, carriage and ship."],
-    ["ACCESS", "Planned", "Performance", "Measure frame times", "The target is 60 frames per second. We still need device tests in busy towns, during fights and on long journeys."],
+    ["TRAVEL", "Planned", "Transport", "Cross the next pass", "The seven inns already offer wagon rides paid for in travel time. Riding a horse and sailing a ship are future goals."],
+    ["ACCESS", "Playtest", "Performance", "Measure frame times", "Open Performance in Settings to review the last complete five seconds of field play. The 60 fps target still needs testing on each device."],
     ["PARTY", "Long term", "Multiplayer", "Travel together", "Explore local split-screen, player-hosted games and the infrastructure for persistent shared worlds."],
     ["TOWN", "Long term", "Community", "Build a local economy", "We want players to run inns, hold fairs and trade between towns. Mod support is also a long-term goal."]
   ],

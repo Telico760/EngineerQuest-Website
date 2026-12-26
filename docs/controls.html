@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Controls · War of the Hollow Throne</title>
-<meta name="description" content="Find the Xbox, keyboard, mouse and touch controls for the Market Roads region. Compare the actions for all twelve starting classes.">
+<title>Field guide · War of the Hollow Throne</title>
+<meta name="description" content="Compare all twelve classes and find Xbox, keyboard, mouse and touch controls. Follow the road to the Ashen Pier and forge a seal for your weapon.">
 <link rel="icon" href="mark.svg">
 <link rel="canonical" href="https://telico760.github.io/EngineerQuest-Website/controls.html">
 <meta property="og:title" content="Field guide · War of the Hollow Throne">
-<meta property="og:description" content="Take a trade order, explore the valley and find the right controls for your class.">
+<meta property="og:description" content="Break a guard, track a caravan and socket your first weapon in Avarren.">
 <meta property="og:image" content="https://telico760.github.io/EngineerQuest-Website/assets/league-market.webp">
 <meta property="og:image:alt" content="A traveler approaches a covered market stall.">
 <link rel="stylesheet" href="realm.css">
@@ -20,29 +20,29 @@
 <header id="top"><nav aria-label="Field guide">
 <a class="brand" href="index.html"><img src="mark.svg" alt="">Engineer Quest</a>
 <div class="navlinks"><a href="#layouts">Controller</a><a href="#reference">Controls</a><a href="#combat">Class actions</a><a href="#atlas">Atlas</a></div>
-<a class="archive" href="index.html">Return to Avarren ↗</a>
+<a class="archive" href="index.html#playtest">Playtest notes ↗</a>
 </nav></header>
 <main>
 <section id="layouts" class="wrap">
 <div class="kicker">War of the Hollow Throne　/　Field guide</div>
-<h1>Controls</h1>
-<p>These are the default bindings for the Market Roads playtest. Pick a class to see which attacks and abilities go with each button.</p>
+<h1>Field guide</h1>
+<p>Xbox is the default layout. To see your class actions beside the controller in play, press Menu or Escape and choose <strong>Settings → Xbox controller</strong>.</p>
 <figure>
 <a href="assets/market-controls.svg" target="_blank" rel="noopener"><img src="assets/market-controls.svg" width="1152" height="486" alt="Xbox controller with stick and button assignments. The complete bindings are listed below."></a>
 <figcaption class="bar fine"><span>Xbox layout · LS and RS are the left and right sticks</span><a href="assets/market-controls.svg" target="_blank" rel="noopener">Full size ↗</a></figcaption>
 </figure>
-<div class="shortcuts"><a href="#reference">Movement ↓</a><a href="#combat">Class actions ↓</a><a href="#atlas">Atlas ↓</a></div>
+<div class="shortcuts"><a href="#reference">Movement ↓</a><a href="#combat">Class actions ↓</a><a href="#atlas">Atlas ↓</a><a href="#forge">Smithing ↓</a><a href="#settings">Sound &amp; performance ↓</a></div>
 </section>
 <div class="shade"><section class="wrap section" id="reference">
 <div class="kicker">I　/　Travel</div>
 <h2>On the road</h2>
-<p>Hold a direction when you dodge. Move forward to roll or step to the side to evade.</p>
+<p>Use <strong>B</strong> to interact in the world. In menus, <strong>A</strong> confirms a choice and <strong>B</strong> backs out. Dodge forward to roll or sideways to sidestep.</p>
 <div class="bindings" tabindex="0" role="region" aria-label="Travel controls">
 <table>
 <thead><tr><th scope="col">Action</th><th scope="col">Xbox</th><th scope="col">Keyboard &amp; mouse</th><th scope="col">Touch</th></tr></thead>
 <tbody>
 <tr><th scope="row">Move</th><td>Left stick</td><td>W A S D</td><td>Left pad</td></tr>
-<tr><th scope="row">Run</th><td>Hold X or press and hold LS</td><td>Hold Shift</td><td>Push to edge</td></tr>
+<tr><th scope="row">Run</th><td>Hold X or hold LS down</td><td>Hold Shift</td><td>Push to edge</td></tr>
 <tr><th scope="row">Look</th><td>Right stick</td><td>Move mouse</td><td>Drag on right</td></tr>
 <tr><th scope="row">Zoom</th><td>D-pad up or down</td><td>Wheel</td><td>Pinch on right</td></tr>
 <tr><th scope="row">Jump</th><td>A</td><td>Space</td><td>Jump</td></tr>
@@ -50,50 +50,89 @@
 <tr><th scope="row">Talk, read or gather</th><td>B</td><td>E</td><td>Prompt</td></tr>
 <tr><th scope="row">Drink tonic</th><td>D-pad left</td><td>H</td><td>Tonic</td></tr>
 <tr><th scope="row">Open journal</th><td>View or D-pad right</td><td>J or Tab</td><td>Journal</td></tr>
-<tr><th scope="row">Open map</th><td>View, then A</td><td>M</td><td>Journal, then Map</td></tr>
+<tr><th scope="row">Open map</th><td>View, then A on Map</td><td>M</td><td>Journal, then Map</td></tr>
 <tr><th scope="row">Inventory</th><td>Menu, then Inventory</td><td>I</td><td>Pause, then Inventory</td></tr>
 <tr><th scope="row">Pause</th><td>Menu (Start)</td><td>Escape</td><td>Pause or Back</td></tr>
 </tbody>
 </table>
 </div>
+<p class="fine">Touch refers to on-screen buttons. Mobile compatibility and frame rates still need device testing.</p>
 </section></div>
 <section class="wrap section" id="combat">
 <div class="kicker">II　/　Combat</div>
 <h2>Class actions</h2>
-<p>Try switching from Warrior to Mage. Your shield guard becomes a fireball, and your strike becomes a bolt of magic.</p>
+<p>Compare the weapons and three actions for each of the twelve starting classes. The Warrior carries a shield. The Mage starts with a wand.</p>
+<noscript><p>Showing Warrior controls. Enable JavaScript to switch classes.</p></noscript>
 <label id="chooser" hidden>Starting class <select id="class-pick"></select></label>
+<div aria-live="polite" aria-atomic="true">
+<p class="loadout"><strong id="gear">Sword and shield</strong> <span id="tactic">Use Shield Bash to cut short an enemy’s wind-up.</span></p>
 <div class="bindings" tabindex="0" role="region" aria-label="Combat controls">
 <table>
 <thead><tr><th scope="col">Action</th><th scope="col">Xbox</th><th scope="col">Keyboard &amp; mouse</th><th scope="col">Ability / touch</th></tr></thead>
-<tbody aria-live="polite">
+<tbody>
 <tr><th scope="row">Primary</th><td>RB</td><td>Left click or F</td><td class="skill">Strike</td></tr>
 <tr><th scope="row">Secondary</th><td>LB</td><td>Right click or G</td><td class="skill">Guard</td></tr>
 <tr><th scope="row">Technique</th><td>Y</td><td>Q</td><td class="skill">Shield Bash</td></tr>
 </tbody>
 </table>
 </div>
-<p class="fine">The <a href="index.html#origins">hero builder ↗</a> also explores ideas for future classes. This guide covers the twelve starting classes in the playtest.</p>
+</div>
+<div class="lessons">
+<div><h3>Break a guard</h3><p>Land direct Primary hits on one foe. Two pressure marks break a guard, or four against a leader. Hit with Primary again within three seconds of <strong>Open</strong> for 16 extra damage.</p></div>
+<div><h3>Time a counter</h3><p>Dodge just before impact. Warriors can also face a blow and tap Guard at the last moment, even to turn back a projectile. When <strong>Perfect</strong> appears, press Primary within 1.6 seconds.</p></div>
+</div>
+<details><summary>How do I land a heavy attack?</summary><p>Land two direct Primary hits within 1.65 seconds. When <strong>Heavy</strong> appears, press Primary again within 1.65 seconds. Taking damage breaks the sequence. If you’re shooting, count hits when they land.</p></details>
+<p class="fine">Explore more class ideas in the <a href="index.html#origins">hero builder ↗</a>. Some are still in development.</p>
 </section>
 <section id="atlas" class="shade"><div class="wrap section">
 <div class="kicker">III　/　The atlas</div>
-<h2>Find the market</h2>
-<p>Press View, then A to open your map. On a keyboard, press M. Use the map cursor to inspect a point along the road.</p>
+<h2>The road to the Ashen Pier</h2>
+<p>Press <strong>M</strong> or choose <strong>View → Map</strong>. Select <strong>Place pin</strong> to move a cursor across the chart.</p>
 <figure>
-<a href="assets/world-atlas.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/world-atlas.webp" width="1680" height="946" alt="The Market Roads atlas showing roads, towns and the map key."></a>
-<figcaption class="bar fine"><span>Market Roads · Playtest capture</span><a href="assets/world-atlas.webp" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+<a href="assets/last-window/pier.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/last-window/pier.webp" width="1280" height="720" alt="A traveler looks down the lamp-lit landing toward the winch at Shipwright Row."></a>
+<figcaption class="bar fine"><span>Shipwright Row · Playtest capture</span><a href="assets/last-window/pier.webp" target="_blank" rel="noopener">Full size ↗</a></figcaption>
 </figure>
+<ol class="route">
+<li><h3>Check the sky</h3><p>At a home city, camp or inn, choose <strong>Caravans → The Ashen Pier</strong>. The forecast shows the weather when you arrive. Choose <strong>Ride</strong> to spend time on the road.</p></li>
+<li><h3>Find the wagon</h3><p>Talk to Corren at the pier. On the inn card, choose <strong>Mark black iron</strong>. Look for a white heron on the cart. Each cart offers two free bars once per character.</p></li>
+<li><h3>Follow the marker</h3><p>Return to the inn card and select <strong>The Last Window</strong>. Follow the marker along Shipwright Row. Keep a bar in reserve until you’ve seen the winch.</p></li>
+</ol>
 <div class="bindings" tabindex="0" role="region" aria-label="Atlas controls">
 <table>
 <thead><tr><th scope="col">On the map</th><th scope="col">Xbox</th><th scope="col">Keyboard</th></tr></thead>
 <tbody>
 <tr><th scope="row">Zoom out or in</th><td>LB or RB</td><td>− or +</td></tr>
 <tr><th scope="row">Cycle points</th><td>X or Y</td><td>Q or E</td></tr>
-<tr><th scope="row">Move map cursor</th><td>D-pad in cursor mode</td><td>W A S D</td></tr>
-<tr><th scope="row">Select point</th><td>A in cursor mode</td><td>Enter in cursor mode</td></tr>
+<tr><th scope="row">Move map cursor</th><td>D-pad or left stick</td><td>W A S D</td></tr>
+<tr><th scope="row">Select point</th><td>A</td><td>Enter</td></tr>
 <tr><th scope="row">Leave cursor mode</th><td>B</td><td>Escape</td></tr>
 </tbody></table>
 </div>
-<p class="fine">Touch inputs describe the on-screen controls. Frame rate and device compatibility still need testing.</p>
+</div></section>
+<section class="wrap section" id="forge">
+<div class="kicker">IV　/　Smithing</div>
+<h2>Fit your first seal</h2>
+<div class="smith">
+<figure>
+<a href="assets/last-window/seal.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/last-window/seal.webp" width="1280" height="720" alt="Weapon inspection screen with a blue Squall seal on a sword grip."></a>
+<figcaption class="bar fine"><span>Inspect grip · Squall seal</span><a href="assets/last-window/seal.webp" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+</figure>
+<div class="lessons">
+<div><h3>At the armorer</h3>
+<p>Take <strong>two bars of black iron</strong> and <strong>one cured hide</strong> to an armorer in Dunlin or Redoubt. You can buy the bars there. Choose <strong>View recipes and craft → Forge &amp; oils → Set a black-iron socket</strong>.</p>
+<p>Every weapon, including a spell focus, takes a socket. The included Kestrel seal restores 18 stamina on a heavy Primary or perfect counter.</p></div>
+<div><h3>On the road</h3>
+<p>Open <strong>Inventory → Equipment → Inspect weapon → Inspect grip</strong> to see the fitted seal. Change seals between fights under Equipment. Squall hits harder in rain. Rime grants a stronger ward in snow or fog.</p>
+<p>For another supply run, check <strong>Recipes → Armorer’s orders</strong>. A new order arrives at 07:00 each day.</p></div>
+</div></div>
+</section>
+<section class="shade" id="settings"><div class="wrap section">
+<div class="kicker">V　/　Playtest</div>
+<h2>Sound &amp; performance</h2>
+<details><summary>I can’t hear the game</summary><p>Move the SFX slider in <strong>Settings</strong> to hear a preview. Audio levels carry over to new characters. If the device reads <strong>Dummy</strong>, check your desktop’s sound output and relaunch the game.</p></details>
+<details><summary>How do I check frame times?</summary><p>Play for at least five uninterrupted seconds, then open <strong>Settings → Performance</strong> for the latest complete sample. Compare graphics profiles in the same spot and weather. A steady 60 FPS allows about 16.7 milliseconds per frame. Treat that as a target.</p></details>
+<details><summary>How do I resume my journey?</summary><p>Open <strong>Pause → Save game</strong>. Choose <strong>Load game</strong> from the title screen or during play. You’ll return to a safe location.</p></details>
+<a class="link" href="index.html#playtest">Read the playtest notes ↗</a>
 </div></section>
 </main>
 <footer class="wrap"><a class="brand" href="index.html"><img src="mark.svg" alt="">Engineer Quest</a><span>War of the Hollow Throne</span><a href="#top">Back to top ↑</a></footer>

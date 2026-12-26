@@ -1,0 +1,35 @@
+#portraits { border-bottom: 1px solid var(--line); }
+.portrait-wall {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  align-items: center;
+  gap: clamp(22px, 4vw, 62px);
+  margin-top: 32px;
+}
+.portrait-wall figure { margin: 0; border: 1px solid #a89066; }
+#pair-image { width: 100%; height: auto; background: #544a41; }
+.portrait-wall figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--gold);
+  font: 1.22rem var(--serif);
+  background: #12222d;
+}
+.portrait-wall figcaption button { padding: 7px 18px; font-size: 1.6rem; }
+#pair-options { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 7px; }
+#pair-options button { border: 1px solid #485762; min-height: 44px; font-size: .93rem; }
+#pair-options button[aria-pressed=true] { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+#pair-options button:hover { border-color: var(--gold); }
+.portrait-wall .art-caption { font-size: .92rem; margin-bottom: 0; }
+@media (max-width: 1050px) {
+  .portrait-wall { grid-template-columns: 1fr; }
+  #pair-options { grid-template-columns: repeat(6,minmax(0,1fr)); }
+}
+@media (max-width: 735px) {
+  #pair-options { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  #pair-options button { font-size: .84rem; }
+}
+@media (max-width: 335px) {
+  #pair-options { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

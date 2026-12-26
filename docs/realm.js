@@ -123,13 +123,54 @@ get('guild').onchange()
 show()
 
 const cinema=get('cinema'),film=get('film')
-get('play').onclick=event=>{
-  if(typeof cinema.showModal!=='function')return
-  event.preventDefault()
-  cinema.showModal()
-  if(film.ended)film.currentTime=0
-  film.play().catch(()=>{}) // Controls are available when playback needs a gesture.
+const movies={
+  game:['The Last Window','assets/last-window/pier.webp','In-game footage · 36 seconds · Edited with game audio'],
+  concept:['The second summons','assets/avarren-poster.jpg','Illustrated prologue · 36 seconds · Original score']
+}
+let activeFilm='game'
+for(const trigger of document.querySelectorAll('a[data-film]')){
+  trigger.onclick=event=>{
+    if(typeof cinema.showModal!=='function'||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+    event.preventDefault()
+    const choice=trigger.dataset.film
+    const [title,poster,note]=movies[choice]
+    get('film-title').textContent=title
+    get('film-note').textContent=note
+    get('film-link').href=trigger.href
+    if(activeFilm!==choice){
+      film.pause()
+      film.poster=poster
+      const source=film.querySelector('source')
+      const track=film.querySelector('track')
+      source.src=trigger.href
+      track.src=trigger.href.replace(/\.mp4$/,'.en.vtt')
+      film.load()
+      activeFilm=choice
+    }
+    cinema.showModal()
+    if(film.ended)film.currentTime=0
+    film.play().catch(()=>{}) // Browser may require an additional gesture.
+  }
 }
 get('close').onclick=()=>cinema.close()
 cinema.onclick=event=>{if(event.target===cinema)cinema.close()}
 cinema.onclose=()=>film.pause()
+
+const places={
+  pier:['Shipwright Row','A traveler walks along the lamp-lit pier toward a winch beside a sailing ship.'],
+  cart:['Greywind Mill','A freight wagon under the sign of a white heron stands in the rain.'],
+  seal:['Squall seal','Gold claws hold a blue seal in the pommel on the weapon inspection screen.'],
+  snow:['Rimewatch','A traveler meets an innkeeper in the snow outside the timber lodge.']
+}
+for(const button of get('places').querySelectorAll('button')){
+  button.onclick=()=>{
+    const key=button.dataset.place
+    const [label,description]=places[key]
+    const url='assets/last-window/'+key+'.webp'
+    get('scene').alt=description
+    get('scene').src=url
+    get('larger').href=get('field-image').href=url
+    get('location').textContent=label+' · In-game capture'
+    for(const b of get('places').querySelectorAll('button'))b.setAttribute('aria-pressed',String(button===b))
+  }
+}

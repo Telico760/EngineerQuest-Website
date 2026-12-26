@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>War of the Hollow Throne · Engineer Quest</title>
-<meta name="description" content="An open-world dark fantasy MMORPG in development. Watch the concept trailer, discover Avarren’s 18 peoples and imagine your own hero.">
+<meta name="description" content="Watch The Last Window, a 36-second look at the private single-player build of War of the Hollow Throne. Explore Avarren’s 18 races and 12 playable classes.">
 <link rel="icon" href="mark.svg">
 <link rel="canonical" href="https://telico760.github.io/EngineerQuest-Website/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://telico760.github.io/EngineerQuest-Website/">
 <meta property="og:title" content="War of the Hollow Throne · Engineer Quest">
-<meta property="og:description" content="The knight at the gate died defending this school. In his eyes, he still is. Enter Avarren and meet its people.">
+<meta property="og:description" content="A voice under the pier wants her front door back. See the Sable Coast in The Last Window, a new gameplay preview.">
 <meta property="og:image" content="https://telico760.github.io/EngineerQuest-Website/assets/avarren-throne.webp">
 <meta property="og:image:alt" content="An empty throne overlooks the mountains of Avarren.">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,39 +21,68 @@
 <a class="skip" href="#story">Skip to story</a>
 <header id="top"><nav aria-label="Main">
 <a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a>
-<div class="navlinks"><a href="#story">Story</a><a href="#war">Factions</a><a href="#races">Races</a><a href="#origins">Hero builder</a><a href="#guilds">Guilds</a><a href="#world">World</a><a href="controls.html">Controls</a><a href="#journal">Journal</a></div>
+<div class="navlinks"><a href="#playtest">Playtest</a><a href="#story">Story</a><a href="#war">Factions</a><a href="#races">Races</a><a href="#origins">Hero builder</a><a href="#guilds">Guilds</a><a href="#world">World</a><a href="controls.html">Controls</a><a href="#journal">Journal</a></div>
 <a class="archive" href="archive.html">Art archive ↗</a>
 </nav></header>
 <main>
 <section class="hero" aria-labelledby="title">
 <img class="hero-art" width="1921" height="819" src="assets/avarren-throne.webp" alt="A crown rests on crimson velvet on the empty throne above the river." fetchpriority="high">
 <div class="wrap">
-<div class="kicker decorated">Open-world MMORPG <i></i> In development</div>
+<div class="kicker decorated">Open-world dark fantasy RPG <i></i> In development</div>
 <h1 id="title">War of the<br>Hollow Throne</h1>
-<p>Sixty years ago, King Malrec fell.<br>Tonight, the dead march on Argent Academy.</p>
-<div class="cta"><a id="play" href="assets/avarren-film.mp4" class="primary" aria-haspopup="dialog"><span aria-hidden="true">▶</span> Watch concept trailer</a><a class="ghost" href="#origins">Create a hero <span aria-hidden="true">→</span></a></div>
+<p>Sixty years ago, King Malrec fell.<br>Tonight, his soldiers are at the academy gates.</p>
+<div class="cta"><a id="play" data-film="game" href="assets/last-window/preview.mp4" class="primary" aria-haspopup="dialog"><span aria-hidden="true">▶</span> Watch gameplay</a><a class="ghost" href="#playtest">The Last Window <span aria-hidden="true">↓</span></a></div>
 </div>
 <a class="credit" href="assets/avarren-throne.webp">The Hollow Throne · Concept art ↗</a>
 </section>
 <dialog id="cinema" aria-labelledby="film-title">
 <div class="bar"><h2 id="film-title">War of the Hollow Throne</h2><button type="button" id="close" aria-label="Close trailer">Close ×</button></div>
-<video id="film" controls playsinline preload="none" poster="assets/avarren-poster.jpg">
-<source src="assets/avarren-film.mp4" type="video/mp4">
-<track kind="captions" label="English" srclang="en" src="assets/avarren-film.en.vtt" default>
+<video id="film" controls playsinline preload="none" poster="assets/last-window/pier.webp">
+<source src="assets/last-window/preview.mp4" type="video/mp4">
+<track kind="captions" label="English" srclang="en" src="assets/last-window/preview.en.vtt" default>
 </video>
-<div class="bar fine"><span>Concept film · 36 seconds · Original score and illustrated scenes</span><a href="assets/avarren-film.mp4">Open film ↗</a></div>
+<div class="bar fine"><span id="film-note">In-game footage · 36 seconds · Edited with game audio</span><a id="film-link" href="assets/last-window/preview.mp4">Open film ↗</a></div>
 </dialog>
+<section id="playtest" class="shade" aria-labelledby="window-heading">
+<div class="wrap section">
+<div class="dispatch">
+<div><div class="kicker">Private playtest　/　26 Dec 2026</div>
+<h2 id="window-heading">The Last Window</h2>
+<p class="premise">Every night, the survivors take boats back to Shipwright Row to light the lamps in seven drowned houses. Last night a woman inside one of them asked for her door back.</p>
+<p>Take a wagon to the Ashen Pier and ask Corren about the oil he keeps under the counter. You’ll need a working winch to answer her.</p>
+<a class="link" href="controls.html#atlas">Follow the route to the pier →</a>
+</div>
+<figure>
+<a id="field-image" href="assets/last-window/pier.webp" target="_blank" rel="noopener"><img id="scene" src="assets/last-window/pier.webp" alt="A traveler walks along the lamp-lit pier toward a winch beside a sailing ship." width="1280" height="720" loading="lazy"></a>
+<figcaption class="bar fine"><span id="location" aria-live="polite">Shipwright Row · In-game capture</span><a id="larger" href="assets/last-window/pier.webp" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+<div id="places" role="group" aria-label="Playtest screenshots">
+<button type="button" data-place="pier" aria-pressed="true">The pier</button>
+<button type="button" data-place="cart" aria-pressed="false">Heron cart</button>
+<button type="button" data-place="seal" aria-pressed="false">Weapon seal</button>
+<button type="button" data-place="snow" aria-pressed="false">Rimewatch</button>
+</div>
+</figure>
+</div>
+<div class="routes">
+<div><h3>Two bars of iron</h3><p>Take two bars from a Heron cart. Keep both for a weapon socket or spend one each on the winch and the cart. A driver who can haul a full load pays you more for every delivery to that inn.</p></div>
+<div><h3>A storm on the road</h3><p>Check the weather expected at your destination. Two enemies caught in the same downpour give a Squall seal a chance to show its worth.</p></div>
+<div><h3>Who will you take?</h3><p>Choose from 18 races and 12 classes in the private Linux build. Compare all 36 character portraits from the game.</p><a class="link" href="archive.html#portraits">Meet the cast →</a></div>
+</div>
+<p class="fine">The current game is single-player. Our long-term goal is an open-world MMORPG. <a href="archive.html#roadmap">See what’s planned →</a></p>
+</div>
+</section>
 <section id="story" class="wrap chapter">
 <div class="head"><div class="kicker">I　/　The second summons</div>
 <h2>The knight at the gate died defending this school.</h2>
 <p class="lead">In his eyes, he still is.</p>
-<a class="link" href="#board">See how the two heroes meet ↓</a>
+<a class="link" href="#board">See how the two heroes meet ↓</a><br><a class="link" id="concept" data-film="concept" aria-haspopup="dialog" href="assets/avarren-film.mp4">▶ Watch the illustrated prologue</a>
 </div>
 <div class="text"><div><h3>A soldier’s last winter</h3><p>The first dead soldiers carried medicine across Frostspine Pass in a storm. Their families expected them home by spring. King Malrec kept them marching. He had learned that an oath of service could outlive the soldier who made it. He tore the hearthstones from his subjects’ homes and built a throne that could command their dead.</p></div>
 <div><h3>The first summons</h3><p>When Malrec attacked Argent Academy, the mages of Avarren called for help. Strangers from Earth answered. Together they defeated him. As he fell, Malrec dragged his capital, Harrowmere, under the mountain with thousands still inside. The victors sealed the stairs and left a spell to call for help again if the dead ever climbed out.</p></div>
 <div><h3>Warm stone under snow</h3><p>Last winter, miners at Cinder Gate found a paved street warm enough to melt the snow. Three powers sent armies to hold the way into Harrowmere. The first battle took place in a bakery. Its cellar was the only dry way through.</p></div>
-<div><h3>An orange on the platform</h3><p>Tonight the seal breaks. On Earth, a train stops and an orange rolls up a wall of golden light. In Greymantle, an apprentice at Argent Academy catches the fruit before the first passenger stumbles through. Begin on either side of that doorway.</p></div>
+<div><h3>An orange on the platform</h3><p>Tonight the seal breaks. On Earth, a train stops and an orange rolls up a wall of golden light. In Greymantle, an apprentice at Argent Academy catches the fruit before the first passenger stumbles through. Some of the travelers carry train tickets. Others have ink on their cuffs from the academy’s evening lessons.</p></div>
 <div><h3>The guest at the gate</h3><p>The dead are already at the school. Their commander, Sir Jorren Pike, died here sixty years ago. His orders still say to defend the gate. Now they name the newcomers as invaders. A local student recognizes a missing brother in his ranks. Behind you, families in the hall need a way out.</p></div>
+<div><h3>The last wagon out</h3><p>The playtest begins after your escape from Argent. Your wagon has reached Dunlin or Redoubt. Ask Keeper Senn or Keeper Kerr for the letters from the school. One question follows you up the road. How did thirty survivors put thirty-one names on the roll?</p></div>
 <details><summary>Read the timeline</summary><ol><li><b>Before the Fall</b> · A city of hearths<p>Every household in Harrowmere once had a vote. Families carried their kitchen stools to the council hall.</p></li>
 <li><b>Year 0</b> · The Fall<p>Allies from Earth and Avarren defeat Malrec. Harrowmere sinks beneath Frostspine Pass.</p></li>
 <li><b>Year 17</b> · The peace fractures<p>The victors disagree over whether the dead should be allowed to fight, laid to rest or protected while rescuers search the buried city.</p></li>
@@ -68,7 +97,7 @@
 <div id="houses"><div class="house"><h3>Highcourt Dominion</h3><p>Valcrest wants a mortal ruler to hold the throne. Its border families rely on dead soldiers willing to stand another winter’s watch.</p><p class="price">What happens when a volunteer asks to go home and the emperor says no?</p></div>
 <div class="house"><h3>Thornbound Clans</h3><p>Briarhold wants the throne broken and every stolen hearthstone returned. Families would be free to bury their dead.</p><p class="price">Who takes the watch when the first blizzard cuts off the border villages?</p></div>
 <div class="house"><h3>Vesper Conclave</h3><p>Starfall’s mages want to bind the throne while rescuers search the buried streets. They believe people are still alive below.</p><p class="price">How many years of their own lives will the custodians have to give?</p></div></div>
-<p class="fine">Every banner welcomes every race and profession. Enlistment changes your orders, allies and access to the front.</p></div>
+<p class="fine">These are the three powers in the wider war. In the playtest, the Crown League and the Ember Pact patrol the roads. Your race determines which side you start on.</p></div>
 </section>
 <section id="races" class="wrap section">
 <div class="kicker">III　/　Character atelier</div><h2>The peoples of Avarren</h2>
@@ -103,7 +132,7 @@
 <label>Class<select id="job"></select></label><label>Subclass<select id="path"></select></label>
 <button type="button" id="roll">Try another hero</button><button type="button" id="share">Copy this path</button><small role="status" id="copied"></small>
 </form><div><div id="result" aria-live="polite"></div><a href="#races" class="link">View race artwork ↑</a></div></div>
-<p class="fine">18 races · 20 classes · 40 subclasses · 3 factions · 2 origins. This story preview goes beyond the classes and races in the playtest. Your choices stay on the website.</p>
+<p class="fine">Story builder only · 18 races, 20 classes, 40 subclasses, 3 banners and 2 origins. Your choices stay on this website. The private game has all 18 races, 12 classes and 24 subclasses. <a href="controls.html#combat">Compare playable classes →</a></p>
 </div></section>
 <section id="guilds" class="chapter">
 <a href="assets/avarren-guild.webp"><img loading="lazy" width="1672" height="941" src="assets/avarren-guild.webp" alt="A Kitsune bard bargains with a Goblin trader in a crowded guildhall."></a>
@@ -111,21 +140,21 @@
 <p>At Greymantle’s guild tables, enemies still need one another. Pick a trade to see how a day’s work might begin.</p>
 <label>Guild<select id="guild"><option>Adventurers’ Guild</option><option>Mercers’ Guild</option><option>Forge Union</option><option>Healers’ Chapter</option><option>Veiled Archive</option></select></label>
 <p id="task" aria-live="polite"></p>
-<div class="purse">12 copper to a silver　·　20 silver to a gold</div>
-<p class="fine">A silver buys a bunk for six copper, a bowl of broth for three and breakfast with the change.</p></div>
+<div class="purse">The price of a safe road</div>
+<p class="fine">These guild stories imagine life in Greymantle. In the playtest, innkeepers pay in crowns for freight and you can pick up daily orders.</p></div>
 </section>
 <section id="world" class="shade">
 <a href="assets/avarren-realm.webp"><img class="panorama" loading="lazy" width="1881" height="836" src="assets/avarren-realm.webp" alt="Two travelers look toward the castle of Valcrest and a dragon above the mountains."></a>
 <div class="wrap section"><div class="kicker">VI　/　An open world in development</div>
-<h2>Along the Market Roads</h2>
-<p>A trapper waits under a striped awning with an order for river hides. Beyond his stall, deer tracks lead through the mud to a bend in the water. At dusk the hunters come down from the ridge. By then you’ll want to be on the other side.</p>
-<p>The Market Roads basin is the first region of our open world. Its trading posts, river crossings and academy courts belong to one continuous journey. Follow the river, record the animals you find or bring your goods back to market.</p>
+<h2>From the market to the sea</h2>
+<p>At Wagon Rest, Maud needs someone to carry a sealed roll to the North Gate. Half her fee depends on the wax arriving intact. At the gate, a family needs to know if their son made it out alive.</p>
+<p>The Market Roads, Widow’s Cut and the Sable Coast share one continuous world. Each of seven inns has a wagon under the sign of a white heron. Talk to the drivers and you’ll hear seven accounts of the evacuation.</p>
 <a class="link" href="archive.html#gallery">Explore playtest captures →</a>
-<div class="lore"><div><h3>Places along the road</h3><details><summary>Greymantle</summary><p>An independent city hosts three rival embassies and five guilds. A silver buys a bunk, broth and breakfast. Tonight, an empty bed is harder to find than a silver.</p></details>
+<div class="lore"><div><h3>Places along the road</h3><details><summary>Greymantle</summary><p>An independent city hosts three rival embassies and five guilds. Tonight, every spare bed belongs to a family from the academy.</p></details>
 <details><summary>Argent Academy</summary><p>Greymantle’s academy trains travelers of every allegiance. Students pull the doors off their hinges to carry the wounded through its violet gallery.</p></details>
-<details><summary>Market Roads</summary><p>Maud carries the guild’s roll of missing merchants between the market and the academy. Every name earns her a copper. This morning she found her father’s name in fresh ink, three winters after his burial.</p></details>
+<details><summary>Market Roads</summary><p>Find Linn in Dunlin’s upper market or meet Maud at Wagon Rest. The courier knows every name on the evacuation roll. She buried one of them herself.</p></details>
 <details><summary>Widow’s Cut</summary><p>From Wagon Rest the road rises past Mirror Tarn to the North Gate. Look for the white salt line on the gateposts. A ship’s carpenter marked the water there on the night the port went under.</p></details>
-<details><summary>The Sable Coast</summary><p>Beyond the North Gate, ships lie moored to second-story windows. In the valley the miners call Drowned Silver, a pale seam in the rock runs from the flooded port to the snow crest. Each spring the melt carries a handful of silver coins down to the docks. Every coin bears the face of a king who died before the mint was built.</p><p class="fine">We’re testing the design for this region.</p></details>
+<details><summary>The Sable Coast</summary><p>A red wheel stands at the end of Shipwright Row. On a clear night, look across the water beyond it. Those lights once marked windows high enough to look down on the ships.</p><p class="fine">The coast is playable in the private build. Choose Caravans on the map and ride to the Ashen Pier.</p></details>
 <details><summary>Frostspine Pass</summary><p>Three armies depend on a single forge at Cinder Gate. Something has begun to drink the heat from its fires.</p></details>
 <details><summary>Harrowmere</summary><p>The buried capital still obeys the last orders given in its streets. A baker sets out fresh loaves every dawn. No one has come to collect them in sixty years.</p></details></div><div><h3>Letters and field notes</h3><details><summary>A coat for Evin</summary><blockquote>“Leave the buttons loose. I know what the tenant saw on the road, but until I see my brother with my own eyes, I won’t have you fastening up his burial coat.”</blockquote><p class="byline">Note tucked in a dye-house sewing basket</p></details>
 <details><summary>The second column</summary><blockquote>“Counted thirty walking down to the market. Thirty arrived. Thirty-one names on the paper. The extra one is my father’s. I helped carry his coffin.”</blockquote><p class="byline">Maud, courier on the Argent road</p></details>
@@ -141,10 +170,10 @@
 </section>
 <section id="journal" class="shade"><div class="wrap section"><div class="kicker">VIII　/　Development journal</div>
 <h2>From the studio</h2>
-<article><span>World design</span><div><h3>Beyond the North Gate</h3><p>We’re testing a route from Widow’s Cut to the Sable Coast. A drowned port, a valley of silver and a snow crest give travelers three landmarks to follow. The coast is still in development.</p><a class="link" href="archive.html#plan-COAST">Read the region notes →</a></div></article>
-<article><span>Field guide</span><div><h3>Find your class controls</h3><p>See how the same three buttons let a Warrior raise a shield, a Mage cast a fireball or a Summoner call a wisp. The guide includes an Xbox layout, keyboard shortcuts, touch controls and a map reference.</p><a class="link" href="controls.html">Open the field guide →</a></div></article>
-<article><span>Character art</span><div><h3>From sketch to moving cloth</h3><p>Compare nine paired outfit sheets with the same characters in motion. Freeze the turn at each angle to see how a belt sits over a tunic or how a skirt moves around a boot.</p><a class="link" href="archive.html#fitting">Enter the fitting room →</a></div></article>
-<article><span>Concept film</span><div><h3>Who commands the dead?</h3><p>Follow the fall of King Malrec and the second summons in a 36-second film. The illustrations, moving storybook and original score set the tone for Avarren. See the gallery for actual playtest captures.</p><a class="link" href="assets/avarren-film.mp4">Open film ↗</a>　<a class="link" href="archive.html#gallery">View gallery →</a></div></article>
+<article><span>26 Dec 2026</span><div><h3>Seven lights on the water</h3><p>Shipwright Row is open. Repair a Heron cart, try a weather-sensitive seal or help Corren on the pier. The new preview uses staged, in-engine footage edited with the game’s score and effects. A later fix made the approach to the pier easier to walk. Hardware performance at 60 fps remains to be tested.</p><a class="link" href="assets/last-window/preview.mp4" data-film="game" aria-haspopup="dialog">▶ Watch The Last Window · 36 seconds</a></div></article>
+<article><span>Field guide</span><div><h3>Find your class controls</h3><p>See how the same three buttons let a Warrior raise a shield, a Mage cast a fireball or a Summoner call a wisp. The guide includes an Xbox layout, keyboard shortcuts, touch controls and directions to the Ashen Pier.</p><a class="link" href="controls.html">Open the field guide →</a></div></article>
+<article><span>Character art</span><div><h3>From sketch to moving cloth</h3><p>Compare 36 in-game portraits, then revisit nine early pairs of outfit studies in motion. Freeze the turn at each angle to see how a belt sits over a tunic or how a skirt moves around a boot.</p><a class="link" href="archive.html#fitting">Enter the fitting room →</a></div></article>
+<article><span>Concept film</span><div><h3>Who commands the dead?</h3><p>Follow the fall of King Malrec and the second summons in a 36-second film. The illustrations, moving storybook and original score set the tone for Avarren. See the gallery for actual playtest captures.</p><a class="link" href="assets/avarren-film.mp4" aria-haspopup="dialog" data-film="concept">Open film ↗</a>　<a class="link" href="archive.html#gallery">View gallery →</a></div></article>
 <article><span>World plans</span><div><h3>Trade beyond the valley</h3><p>We want players to run inns, organize fairs and hire crews for long journeys. We’re exploring local split-screen, player-hosted worlds and community mods. These are longer-term goals. The single-player playtest is private, with no public release date.</p><a class="link" href="archive.html#roadmap">Explore the roadmap →</a></div></article>
 </div></section>
 </main>
