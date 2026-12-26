@@ -174,3 +174,40 @@ for(const button of get('places').querySelectorAll('button')){
     for(const b of get('places').querySelectorAll('button'))b.setAttribute('aria-pressed',String(button===b))
   }
 }
+
+// Matched captures from the private build. Keep full frames available on phones.
+const restNotes={
+  wagon:['Wagon and roadside','Look for the torn cover, tipped basket and trail of fruit in the grass.'],
+  face:['Human traveler in daylight','Compare the hairline and the way the shadow under the jaw meets the neck.'],
+  body:['Green and gold traveling outfit','Compare the green skirt and belt, then look at the line of the shoulders against the original drawing.'],
+  angle:['Three-quarter view of the traveler','Watch the light on the cheekbone and the curve of the eyelids.'],
+  side:['Traveler in profile','Trace the outline from brow to chin and the fall of the ponytail.'],
+  back:['Traveler from behind','Compare the silhouette of the ponytail against the shoulders.'],
+  track:['Wheel ruts at the roadside','Follow the wheel marks through the grass between the broken rails and the cart.']
+}
+const split=get('rest-split')
+function moveDivider(){
+  get('rest-compare').style.setProperty('--split',split.value+'%')
+  split.setAttribute('aria-valuetext',split.value+'% before, '+(100-split.value)+'% after')
+}
+split.addEventListener('input',moveDivider)
+moveDivider()
+const viewButtons=document.querySelectorAll('[data-rest]')
+for(const button of viewButtons){
+  button.addEventListener('click',()=>{
+    const key=button.dataset.rest
+    const [title,note]=restNotes[key]
+    for(const b of viewButtons)b.setAttribute('aria-pressed',String(b===button))
+    for(const side of ['before','after']){
+      const img=get('rest-'+side)
+      const url='assets/wagon-rest/'+key+'-'+side+'.webp'
+      img.alt=title+' '+side+' the art update'
+      get(side==='before'?'old-view':'new-view').href=url
+      img.src=url
+    }
+    get('rest-note').textContent=note
+    get('rest-link').href='?view='+key+'#wagon-rest'
+  })
+}
+const restView=new URLSearchParams(location.search).get('view')
+for(const button of viewButtons)if(button.dataset.rest===restView)button.click()

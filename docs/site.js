@@ -33,9 +33,14 @@ choices('#slides',studies.map(g=>g[1]),i=>{let [src,alt]=studies[i];$('#key').sr
 for(const [id,date,title,src,...notes] of milestones){
  let d=el('details'),s=el('summary'),a=el('article'),t=el('div')
  d.id='entry-'+id;d.open=id===milestones[0][0]
- s.append(el('time',date),el('span',title),el('small',id==='WINDOW'?'Playtest':/^P\d/.test(id)?'Playtest '+id.slice(1):id.startsWith('ART')?'Art study':'Archive'))
+ s.append(el('time',date),el('span',title),el('small',['WINDOW','REST'].includes(id)?'Playtest':/^P\d/.test(id)?'Playtest '+id.slice(1):id.startsWith('ART')?'Art study':'Archive'))
  if(src)a.append(photo(src,title+' development study'))
  for(const n of notes)t.append(el('p',n))
+ if(id==='REST'){
+   const link=el('a','Compare Wagon Rest →')
+   link.href='index.html#wagon-rest'
+   t.append(link)
+ }
  a.append(t);d.append(s,a);$('#history').append(d)
 }
 const filters=['All',...new Set(work.map(item=>item[1]))]

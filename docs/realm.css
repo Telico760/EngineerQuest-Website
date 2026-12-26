@@ -201,3 +201,33 @@ form{grid-template-columns:1fr}
 }
 @media(max-width:700px){.navlinks{gap:19px}}
 @media(max-width:520px){#places{grid-template-columns:repeat(2,1fr)}}
+
+/* The range control spans the whole photograph for touch and keyboard use. */
+#rest-heading{margin-bottom:16px}
+/* The original sheet has two rows. The study follows the traveler on the first row. */
+.rest-art{display:block;margin-top:20px;color:var(--gold);font-size:.86rem}
+.rest-art img{width:100%;aspect-ratio:2.085;object-fit:cover;object-position:center top;border:1px solid #71654f}
+.rest-art:hover img{border-color:var(--gold)}
+.rest-art span{display:block;margin-top:5px}
+.rest-views{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-bottom:10px}
+@media(max-width:605px),(min-width:951px) and (max-width:1200px){
+ .rest-views{grid-template-columns:repeat(12,1fr)}
+ .rest-views button{grid-column:span 3}
+ .rest-views button:nth-child(n+5){grid-column:span 4}
+}
+.rest-views button{min-height:44px;padding:8px 2px;font-size:clamp(.78rem,1.35vw,.93rem)}
+.rest-compare{--split:30%;position:relative;overflow:hidden;background:#131d22;border:1px solid #97815e}
+#rest-after{aspect-ratio:16/9}
+#rest-before,.rest-divider,#rest-split{position:absolute;inset:0;width:100%;height:100%;margin:0}
+#rest-before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.rest-divider{pointer-events:none;left:var(--split);width:2px;background:#fff2d6;box-shadow:0 0 4px #0008}
+.rest-divider span{position:absolute;top:78%;left:50%;transform:translate(-50%,-50%);display:grid;place-content:center;width:42px;height:42px;background:#0a1013e8;border:1px solid var(--gold);border-radius:50%;font:1.65rem/1 var(--serif);white-space:nowrap;color:var(--gold)}
+#rest-split{opacity:0;cursor:ew-resize;touch-action:pan-y}
+.rest-compare:focus-within{outline:3px solid var(--gold);outline-offset:3px}
+#wagon-rest .bar{gap:5px}
+#wagon-rest .bar a{display:inline-block;padding:10px 0}
+#wagon-rest figcaption{padding:0}
+#wagon-rest figcaption p{margin:0}
+#rest-guide{font-size:.82rem}
+#rest-note{padding-top:.65rem;color:var(--ivory)}
+@media(max-width:480px){#wagon-rest .bar{font-size:.76rem}.rest-divider span{width:32px;height:32px}}

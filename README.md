@@ -2,6 +2,8 @@
 
 [Explore Avarren](https://telico760.github.io/EngineerQuest-Website/) · [Character art](https://telico760.github.io/EngineerQuest-Website/#races) · [Preview a hero](https://telico760.github.io/EngineerQuest-Website/#origins) · [Development journal](https://telico760.github.io/EngineerQuest-Website/#journal) · [Art archive](https://telico760.github.io/EngineerQuest-Website/archive.html)
 
+[Wagon Rest](https://telico760.github.io/EngineerQuest-Website/#wagon-rest) pairs the original Human design with seven matched views from the private build. Compare the [traveler’s face](https://telico760.github.io/EngineerQuest-Website/?view=face#wagon-rest), [field outfit](https://telico760.github.io/EngineerQuest-Website/?view=body#wagon-rest) or [wagon tracks](https://telico760.github.io/EngineerQuest-Website/?view=track#wagon-rest). The art study and The Last Window film show different stages of development.
+
 [The Last Window](https://telico760.github.io/EngineerQuest-Website/#playtest) is the 26 December 2026 public preview of the private Linux playtest. Watch staged gameplay on the Sable Coast, meet [36 playable characters](https://telico760.github.io/EngineerQuest-Website/archive.html#portraits) and use the [field guide](https://telico760.github.io/EngineerQuest-Website/controls.html) to explore the controls and equipment of twelve classes. The campaign is currently single-player. Multiplayer and a persistent shared world are long-term plans.
 
 The illustrated prologue tells the story of the siege. The game opens after the wagon escape, in Dunlin or Redoubt. The website’s hero builder explores possible story paths and does not create an in-game save.
@@ -22,8 +24,11 @@ Open [localhost](http://127.0.0.1:8000/). Review on a desktop and a narrow scree
 4. Open a guild contract, the timeline and the field notes. Confirm the archive is reachable and old links such as [the fitting room](http://127.0.0.1:8000/#fitting) open the intended sections.
 5. In the archive, compare the 18 pairs in The Last Window with their original artwork. Test previous and next at both ends and reopen a [shared comparison](https://telico760.github.io/EngineerQuest-Website/archive.html?lineage=human#portraits) on a phone. The nine original Atelier sheets and nine travel sheets have their own full-size links. Switch character, costume and pose in the earlier fitting room. Open all three gallery categories. Use the arrow keys to move between frames. Escape closes the viewer.
 6. Open the field guide. Check the full-size Xbox layout. Select Mage and verify that RB, LB and Y correspond to Arc Bolt, Fireball and Arc Volley.
+7. At Wagon Rest, drag the divider to both edges and try the arrow keys, Home and End. Switch among all seven cameras and check the full frames. Reopen a shared view on a phone.
 
 ## Preview media
+
+- `docs/assets/wagon-rest/` holds matched before and after images from the same camera. The divider clips the earlier frame. Keep the framing, resolution and camera consistent across each pair. Only use reviewed web copies. The original Human design links to the existing Atelier sheet.
 
 - In `docs/assets/last-window/`, `preview.mp4` is a 36-second web edit of staged game footage. H.264 video at 1280 × 720, 24 fps, stereo AAC and a front-loaded MP4 index allow progressive playback. `preview.en.vtt` describes the sound and action. The pier was recorded before the final walking-route fix. Timing reflects the edit. Measure frame times in the game.
 - `city.webp`, `cart.webp`, `seal.webp`, `snow.webp` and `pier.webp` are in-engine screenshots. The 18 plates in `pairs/` present adult characters from the playable roster in consistent lighting. The 36 choices share nine pairs of underlying rigs. Edit the display order in `chronicle.js`. The archive’s older fitting room documents earlier development.

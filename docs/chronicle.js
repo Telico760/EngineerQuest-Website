@@ -9,6 +9,9 @@ window.CHRONICLE = {
     ["last-window/city","Inside Dunlin Academy"]
   ],
   milestones: [
+    ["REST", "26 Dec 2026", "The turn at Wagon Rest", "wagon-rest/wagon-after",
+      "A pair of wheel tracks turns off the north road. The trail ends in the grass beside a broken fence, a short walk from Maud.",
+      "We returned to that bend with the Human traveler's original green and gold outfit as our reference. The field study on the home page pairs views from the same camera before and after the art update."],
     ["WINDOW", "26 Dec 2026", "The Last Window", "last-window/pier",
       "Seven households kept their windows lit when the lower town went under. The survivors still row out to light them. Yesterday someone inside asked for her front door back.",
       "Ride to the Ashen Pier and ask Corren about the windows. Find the white heron, then follow the landing to the red wheel. Return after dark to see what your choice meant for one family.",
@@ -27,6 +30,7 @@ window.CHRONICLE = {
       "The first market route began with a trapper’s order. Follow tracks to the river, record an animal or hunt it, then return to trade. Along the way, use the atlas to find services and mark the road home."]
   ],
   work: [
+    ["REST", "Playtest", "Travel", "Read the road at Wagon Rest", "Walk north from Dunlin. Look for the tracks at the bend and follow them to the abandoned load. You can keep exploring without taking Maud’s job."],
     ["WINDOW", "Playtest", "Story", "Raise the door at Shipwright Row", "Take the caravan to the Ashen Pier. Follow The Last Window from the inn card. Read the letter carefully. Your answer stays with this character."],
     ["HERON", "Playtest", "Trade", "Mend a Heron cart", "Each of seven carts carries two spare bars of black iron. Use one to mend the axle and earn two extra crowns on future freight deliveries to that inn."],
     ["WEATHER", "Playtest", "Weather", "Follow the storm", "Check the forecast for your arrival before boarding a wagon. Try a Squall seal in rain or a Rime seal in mist or snow."],
