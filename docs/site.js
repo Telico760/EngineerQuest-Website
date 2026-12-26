@@ -7,17 +7,25 @@ function choices(target,items,onSelect,initial=0){
  b.setAttribute('aria-pressed',i===initial);b.onclick=()=>{for(let x of frag.children)x.setAttribute('aria-pressed',x===b);onSelect(i)}
  frag.append(b)})
 }
-let pairIndex=0
+const originalPlates=new Set(['human','elf','dwarf','cobalt','orc','goblin','demon','vampire','werewolf'])
+const requestedLineage=new URLSearchParams(location.search).get('lineage')
+let pairIndex=Math.max(0,peoples.findIndex(p=>p.toLowerCase()===requestedLineage))
 const pairOptions=$('#pair-options')
 function showPair(i){
  pairIndex=i
  const name=peoples[i],image=$('#pair-image')
- image.src='assets/last-window/pairs/'+name.toLowerCase()+'.webp'
+ const slug=name.toLowerCase(),art=$('#pair-art')
+ art.src='assets/'+(originalPlates.has(slug)?'atelier-':'lineage/art-')+slug+'.webp'
+ art.alt=name+' woman and man in the paired outfit study'
+ $('#pair-art-full').href=art.src
+ $('#pair-share').href='?lineage='+slug+'#portraits'
+ image.src='assets/last-window/pairs/'+slug+'.webp'
  image.alt=name+' man and woman in the character preview'
  $('#pair-full').href=image.src
  $('#pair-label').textContent=String(i+1).padStart(2,'0')+' / '+peoples.length+' · '+name
 }
-choices('#pair-options',peoples,showPair)
+choices('#pair-options',peoples,showPair,pairIndex)
+showPair(pairIndex)
 $('#pair-prev').onclick=()=>pairOptions.children[(pairIndex+peoples.length-1)%peoples.length].click()
 $('#pair-next').onclick=()=>pairOptions.children[(pairIndex+1)%peoples.length].click()
 const studies=gallery.filter(g=>g[0].startsWith('study-'))

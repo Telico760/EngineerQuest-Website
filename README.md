@@ -20,7 +20,7 @@ Open [localhost](http://127.0.0.1:8000/). Review on a desktop and a narrow scree
 2. Compare original outfits, travel outfits and the scout kit. Underwear studies must load only when selected on a supported race. Choose a race, switch to the hero builder and confirm the matching race. Open a full-size sheet.
 3. Change origin, class, specialization and faction. Share a path and reopen the copied URL. If clipboard access is unavailable, the link appears beside the controls.
 4. Open a guild contract, the timeline and the field notes. Confirm the archive is reachable and old links such as [the fitting room](http://127.0.0.1:8000/#fitting) open the intended sections.
-5. In the archive, cycle through the 18 portrait pairs and check wraparound. Switch character, costume and pose in the earlier fitting room. Open all three gallery categories. Use the arrow keys to move between frames. Escape closes the viewer.
+5. In the archive, compare the 18 pairs in The Last Window with their original artwork. Test previous and next at both ends and reopen a [shared comparison](https://telico760.github.io/EngineerQuest-Website/archive.html?lineage=human#portraits) on a phone. The nine original Atelier sheets and nine travel sheets have their own full-size links. Switch character, costume and pose in the earlier fitting room. Open all three gallery categories. Use the arrow keys to move between frames. Escape closes the viewer.
 6. Open the field guide. Check the full-size Xbox layout. Select Mage and verify that RB, LB and Y correspond to Arc Bolt, Fireball and Arc Volley.
 
 ## Preview media
