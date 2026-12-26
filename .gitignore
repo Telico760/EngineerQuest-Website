@@ -192,3 +192,7 @@
 !/docs/assets/avarren-poster.jpg
 !/docs/assets/lineage/
 !/docs/assets/lineage/*.webp
+!/docs/controls.html
+!/docs/controls.css
+!/docs/controls.js
+!/docs/assets/guide-*.webp
