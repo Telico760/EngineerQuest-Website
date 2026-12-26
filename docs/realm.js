@@ -178,10 +178,10 @@ for(const button of get('places').querySelectorAll('button')){
 // Matched captures from the private build. Keep full frames available on phones.
 const restNotes={
   wagon:['Wagon and roadside','Look for the torn cover, tipped basket and trail of fruit in the grass.'],
-  face:['Human traveler in daylight','Compare the hairline and the way the shadow under the jaw meets the neck.'],
+  face:['Human traveler in daylight','Look at the hazel irises and the shadow under Sable’s jaw.'],
   body:['Green and gold traveling outfit','Compare the green skirt and belt, then look at the line of the shoulders against the original drawing.'],
-  angle:['Three-quarter view of the traveler','Watch the light on the cheekbone and the curve of the eyelids.'],
-  side:['Traveler in profile','Trace the outline from brow to chin and the fall of the ponytail.'],
+  angle:['Three-quarter view of the traveler','Look for the gold leaves on the gathered sleeves and the light along the lower collar.'],
+  side:['Traveler in profile','Trace the line from the ponytail to the collar and the curve of the shoulder.'],
   back:['Traveler from behind','Compare the silhouette of the ponytail against the shoulders.'],
   track:['Wheel ruts at the roadside','Follow the wheel marks through the grass between the broken rails and the cart.']
 }
