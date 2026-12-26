@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>In the field · War of the Hollow Throne</title>
+<meta name="description" content="See the original character designs beside two playable versions of Avarren. Compare the dwarf’s beard, the waters of Mirror Tarn and a mage’s Fireball.">
+<link rel="canonical" href="https://telico760.github.io/EngineerQuest-Website/fieldbook.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="realm.css">
+<link rel="stylesheet" href="fieldbook.css">
+<script defer src="chronicle.js"></script>
+<script defer src="fieldbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#compare">Skip to comparisons</a>
+<header><nav aria-label="Field study">
+<a class="brand" href="index.html"><img src="mark.svg" alt="">Engineer Quest</a>
+<div class="navlinks"><a href="index.html#wagon-rest">Wagon Rest</a><a href="archive.html#portraits">Art archive</a><a href="controls.html#combat">Combat guide</a></div>
+<a class="archive" href="index.html#journal">Journal ↗</a>
+</nav></header>
+<main>
+<div class="mast">
+<div class="kicker">War of the Hollow Throne　/　Playtest journal</div>
+<h1>In the field</h1>
+<p>From a gold band in a dwarf’s beard to the light on Mirror Tarn, see what changed between two visits to Avarren.</p>
+</div>
+<section aria-label="Compare two builds" id="compare">
+<div class="rail">
+<div id="chapters" role="group" aria-label="Subject"></div>
+<div class="turn"><button id="prev" aria-label="Previous view">←</button>
+<select id="choose" aria-label="Choose a view"></select>
+<button id="next" aria-label="Next view">→</button></div>
+</div>
+<noscript><p>Turn on JavaScript to change views. The first comparison shows the dwarf in the fitting room.</p></noscript>
+<div class="spread has-art" id="spread">
+<figure id="art"><figcaption>Original concept</figcaption>
+<a href="assets/atelier-dwarf.webp" target="_blank" rel="noopener"><img width="1254" height="1254" src="assets/atelier-dwarf.webp" alt="Dwarf costume study"></a></figure>
+<figure id="earlier"><figcaption>Before <span>Wagon Rest</span></figcaption>
+<a href="assets/fieldbook/dwarf-studio-before.webp" target="_blank" rel="noopener"><img width="1280" height="720" src="assets/fieldbook/dwarf-studio-before.webp" alt="Dwarf in the previous build"></a></figure>
+<figure id="now"><figcaption>After <span>Avarren Light</span></figcaption>
+<a href="assets/fieldbook/dwarf-studio-after.webp" target="_blank" rel="noopener"><img width="1280" height="720" src="assets/fieldbook/dwarf-studio-after.webp" alt="Dwarf in the revised build"></a></figure>
+</div>
+<div class="note">
+<div aria-live="polite"><div class="kicker" id="folio"></div><h2 id="title">The dwarf’s beard</h2>
+<p id="note">Follow the line of the beard from the chin to the lowest band.</p></div>
+<div class="links"><a id="share" class="link" href="?view=dwarf-studio">Link to this view ↗</a><span>Open any image for the full frame.</span></div>
+</div>
+</section>
+<section class="motion" id="motion">
+<div>
+<div class="kicker">At the practice targets</div>
+<h2>Spell and steel</h2>
+<p>Watch a mage cast Fireball, then follow a warrior’s sword from the backswing to contact. The earlier build is on the left. Both halves play in slow motion.</p>
+<p class="tempo">All twelve classes can now follow the first direct Primary hit with a Technique. When <strong>Link</strong> appears, press Y or Q within 0.65 seconds of impact to speed up the move, or stay with Primary for a heavy third hit.</p>
+<a href="controls.html#follow" class="link">Read the timing guide →</a>
+</div>
+<figure>
+<figcaption><span>Before</span><span>After</span></figcaption>
+<video controls loop muted playsinline preload="none" poster="assets/fieldbook/practice.webp" src="assets/fieldbook/practice.mp4" aria-label="Silent, synchronized comparison of Fireball and a warrior strike, earlier build on the left and current build on the right"></video>
+<a class="link" href="assets/fieldbook/practice.mp4">Open the silent clip ↗</a>
+</figure>
+</section>
+<details><summary>How we captured these views</summary>
+<p>We used the same camera positions, time of day and action cues in two private Linux playtests. The original drawings are the artists’ reference. Every before and after frame comes from the playable campaign in Godot 4.8. We hid the interface and used the software renderer at 1280 × 720, with full character detail and simplified scenery. The fitting room uses its own lights and a close camera.</p>
+<p>The two actions use fixed simulation steps. Clip speed is set for comparison. We still need to measure performance on gaming hardware. The appearance of hair, skin, distant terrain and water remains in progress.</p>
+</details>
+</main>
+<footer><a class="brand" href="index.html">War of the Hollow Throne</a><a href="#compare">Back to comparisons ↑</a></footer>
+</body>
+</html>

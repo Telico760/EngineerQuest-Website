@@ -1,5 +1,7 @@
 # War of the Hollow Throne · Engineer Quest
 
+[In the field](https://telico760.github.io/EngineerQuest-Website/fieldbook.html) compares Wagon Rest with Avarren Light in 35 matched pairs. See the [dwarf in play](https://telico760.github.io/EngineerQuest-Website/fieldbook.html?view=dwarf#compare), [Mirror Tarn](https://telico760.github.io/EngineerQuest-Website/fieldbook.html?view=lake#compare), [Fireball](https://telico760.github.io/EngineerQuest-Website/fieldbook.html?view=mage-43#compare) and the [silent slow-motion study](https://telico760.github.io/EngineerQuest-Website/fieldbook.html#motion). The comparison includes all 18 male field portraits and selected fitting room and Sable views.
+
 [Explore Avarren](https://telico760.github.io/EngineerQuest-Website/) · [Character art](https://telico760.github.io/EngineerQuest-Website/#races) · [Preview a hero](https://telico760.github.io/EngineerQuest-Website/#origins) · [Development journal](https://telico760.github.io/EngineerQuest-Website/#journal) · [Art archive](https://telico760.github.io/EngineerQuest-Website/archive.html)
 
 [Wagon Rest](https://telico760.github.io/EngineerQuest-Website/#wagon-rest) pairs the original Human design with seven matched views from the private build. Compare the [traveler’s face](https://telico760.github.io/EngineerQuest-Website/?view=face#wagon-rest), [field outfit](https://telico760.github.io/EngineerQuest-Website/?view=body#wagon-rest) or [wagon tracks](https://telico760.github.io/EngineerQuest-Website/?view=track#wagon-rest). The art study and The Last Window film show different stages of development.
@@ -35,6 +37,8 @@ Open [localhost](http://127.0.0.1:8000/). Review on a desktop and a narrow scree
 - Update the playtest feature in `index.html`, screenshot descriptions in `realm.js` and the gallery, dated milestones and roadmap in `chronicle.js` together. Keep direct links and captions working for both films. Serve only publication copies from this repository.
 
 ## Content boundaries
+
+- The comparison in `docs/fieldbook.html` uses `fieldbook.js`, `fieldbook.css`, the existing roster in `chronicle.js` and only reviewed web exports in `assets/fieldbook/`. Keep each earlier and later capture at identical framing and resolution. Check all three sections, the link to the selected view, full images and both sides of the clip on wide and narrow screens. Preserve the older Wagon Rest slider and The Last Window gallery as historical records.
 
 - The current page uses `docs/index.html`, `realm.css`, `realm.js` and `codex.js`. Keep roster and option order stable. Existing shared links encode origin, race, faction, class and subclass by index. The 18 races, 40 class-specific branches, three factions and two origins yield 4,320 previews.
 - Nine original paired `docs/assets/atelier-*.webp` plates are the default for their respective races. In `docs/assets/lineage/`, paired travel outfits use `art-` and scout kits use `scout-` for all 18 races. The eight optional adult underwear studies use `regalia-`. Use lowercase race filenames, and update the two availability lists in `realm.js` when adding sheets. Changing race always resets to the original or travel outfit.
