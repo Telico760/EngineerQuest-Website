@@ -1,48 +1,25 @@
-(() => {
-  const buttons = [...document.querySelectorAll('[data-layout]')];
-  const tabs = [...document.querySelectorAll('[data-context]')];
-  const image = document.getElementById('layout-image');
-  const layouts = {
-    standard: {
-      name: 'Standard',
-      image: 'assets/guide-controls.webp',
-      note: 'Keep your thumb on the camera stick. Use the right bumper and trigger to attack.',
-      keys: {interact: 'X', light: 'RB', skill: 'Y', heavy: 'RT'}
-    },
-    alternate: {
-      name: 'Alternate',
-      image: 'assets/guide-controls-alt.webp',
-      note: 'Attack with X and Y. The right bumper now interacts, and the right trigger uses your class skill.',
-      keys: {interact: 'RB', light: 'X', skill: 'RT', heavy: 'Y'}
-    }
-  };
-  function chooseLayout(id) {
-    const layout = layouts[id];
-    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === id)));
-    document.querySelectorAll('[data-name]').forEach(label => label.textContent = layout.name);
-    document.querySelectorAll('[data-full]').forEach(link => link.href = layout.image);
-    document.querySelectorAll('kbd').forEach(key => {
-      if (key.dataset.binding) key.textContent = layout.keys[key.dataset.binding];
-      key.dataset.key = key.textContent;
-    });
-    image.alt = layout.name + ' controller layout in Godot. All assignments are listed in the button guide below.';
-    image.src = layout.image;
-    document.getElementById('layout-note').textContent = layout.note;
-  }
-  function chooseActivity(id) {
-    tabs.forEach(button => {
-      const active = button.dataset.context === id;
-      button.setAttribute('aria-pressed', String(active));
-      document.getElementById(button.dataset.context).hidden = !active;
-    });
-  }
-  buttons.forEach(button => button.addEventListener('click', () => chooseLayout(button.dataset.layout)));
-  tabs.forEach(button => {
-    button.setAttribute('aria-controls', button.dataset.context);
-    button.addEventListener('click', () => chooseActivity(button.dataset.context));
-  });
-  chooseLayout('standard');
-  chooseActivity('road');
-  document.querySelector('.selector').hidden = false;
-  document.querySelector('.contexts').hidden = false;
-})();
+// Keep the three abilities in the order of the field guide. Avoid sharing gameplay code.
+const skills = {
+  Warrior:    ['Strike',    'Guard',       'Shield Bash'],
+  Mage:       ['Arc Bolt',  'Fireball',    'Arc Volley'],
+  Spellblade: ['Strike',    'Fireball',    'Flame Blade'],
+  Rogue:      ['Slash',     'Throw Knife', 'Evade'],
+  Ranger:     ['Shoot',     'Pierce',      'Mark'],
+  Cleric:     ['Smite',     'Heal',        'Holy Light'],
+  Summoner:   ['Soul Bolt', 'Call Wisp',   'Soul Link'],
+  Scholar:    ['Star Bolt', 'Eclipse',     'Nova'],
+  Artificer:  ['Hammer',    'Sentry',      'Overload'],
+  Alchemist:  ['Acid',      'Elixir',      'Fire Bomb'],
+  Druid:      ['Thorn',     'Regrowth',    'Briars'],
+  Monk:       ['Jab',       'Focus',       'Chi Wave']
+}
+const picker = document.getElementById('class-pick')
+const abilities = document.querySelectorAll('#combat .skill')
+for (const name of Object.keys(skills)) picker.add(new Option(name, name))
+function refresh() {
+  abilities.forEach((cell, i) => { cell.textContent = skills[picker.value][i] })
+}
+picker.addEventListener('change', refresh)
+window.addEventListener('pageshow', refresh)
+document.getElementById('chooser').hidden = false
+refresh()

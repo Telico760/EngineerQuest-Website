@@ -40,7 +40,7 @@ function display(i){
  prev.onclick=()=>display(index-1);next.onclick=()=>display(index+1)
  under.replaceChildren(prev,labelEl,next);dlg.showModal()
  }
- $('#under span').textContent=label+' · '+(concept?'Concept art':'Playtest 13')
+ $('#under span').textContent=label+' · '+(concept?'Concept art':'Market Roads')
 }
 function galleryTab(i){
  concept=Boolean(i)
@@ -49,19 +49,11 @@ function galleryTab(i){
  $('#pictures').replaceChildren()
  pics.forEach(([file,title],i)=>{let b=el('button');b.append(photo(file,''),document.createTextNode(title));b.onclick=()=>display(i);$('#pictures').append(b)})
 }
-choices('#choices',['Playtest 13','Concept art'],galleryTab);galleryTab(0)
-$('#play').onclick=()=>{
- $('#proof').pause();$('#fit-clip').pause();$('#impact-slot video')?.pause()
- let v=el('video'),track=el('track')
- v.controls=true;v.playsInline=true;v.poster='assets/poster.jpg';v.src='assets/web.mp4'
- track.kind='captions';track.srclang='en';track.label='English';track.src='assets/trailer.en.vtt';v.append(track)
- media.replaceChildren(v);under.textContent='The Names We Carry · Concept sheets, 3D studies and Playtest 13'
- dlg.showModal();v.play().catch(()=>{})
-}
+choices('#choices',['Market Roads','Concept art'],galleryTab);galleryTab(0)
 $('#close').onclick=()=>dlg.close()
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
-dlg.onclose=()=>{let v=$('#media video');if(v)v.pause();media.replaceChildren();under.replaceChildren()}
-dlg.onkeydown=e=>{if($('#media video'))return;if(e.key==='ArrowRight')display(index+1);if(e.key==='ArrowLeft')display(index-1)}
+dlg.onclose=()=>{media.replaceChildren();under.replaceChildren()}
+dlg.onkeydown=e=>{if(e.key==='ArrowRight')display(index+1);if(e.key==='ArrowLeft')display(index-1)}
 $('#date').textContent='Updated '+new Date(updated+'T12:00:00Z').toLocaleString('en-GB',{timeZone:'UTC',dateStyle:'long'})
 function deepLink(){const target=document.getElementById(location.hash.slice(1));if(target?.tagName==='DETAILS'){target.open=true;target.scrollIntoView()}}
 addEventListener('hashchange',deepLink);deepLink()
@@ -71,8 +63,7 @@ const proofs=[
  ['Woman','three-woman','portrait-human','The courier','Watch her glance shift before the turn. The third portrait changes the lids, hair strands, collar and bodice. The original playable Human is the comparison for both designs.','woman'],
  ['Man','three-man','portrait-human','The watchman','Compare the jaw, skin tone and stubble as he turns into the light. The reaction now starts with the eyes.','man'],
  ['Equipment','guard','battle-guard','Holding the line','Both guards brace behind the pointed shield. The first pass showed the equipment on a table. The playtest Warrior carries a round sun shield.','equipment'],
- ['Classroom','lesson','exploration','A lesson for two','One flame for each student. As soon as both are alight the brass rings respond. The first study centered on the professor. Playtest 13 handles the lesson through a separate interaction.','classroom'],
- ['Crossing','ford','afternoon','Before the bell falls silent','The skiff rocks beside the landing. Look for wind in the overhanging alder and the foam in the shallows. The original bell and clapper keep their separate rhythms.','river']
+ ['Classroom','lesson','exploration','A lesson for two','One flame for each student. As soon as both are alight the brass rings respond. The first study focused on the professor.','classroom']
 ]
 let selection=0,comparison=0
 function changeStudy(i){
@@ -83,14 +74,14 @@ function changeStudy(i){
  proof.setAttribute('aria-label',title+' · silent Blender study')
  $('#shot').src='assets/'+(comparison?'proof-'+previous:shot)+'.webp'
  $('#shot').alt=label+(comparison?' · previous Blender study':' · Market Roads baseline')
- $('#shot-label').textContent=comparison?'Prior design  /  Blender':'Playtest 13  /  Godot capture'
+ $('#shot-label').textContent=comparison?'Prior design  /  Blender':'Market Roads  /  Godot capture'
  $('#shot-link').href=$('#shot').src
  $('#study-title').textContent=title;$('#study-copy').textContent=desc
  $('#study-full').href=proof.poster
  $('#study-full').setAttribute('aria-label','Open still for '+title)
 }
 choices('#study-options',proofs.map(x=>x[0]),changeStudy)
-choices('#compare-source',['Playtest 13','Prior art pass'],i=>{comparison=i;changeStudy(selection)})
+choices('#compare-source',['Market Roads','Prior art pass'],i=>{comparison=i;changeStudy(selection)})
 changeStudy(0)
 const fits=['Human','Elf','Dwarf','Cobalt','Orc','Goblin','Demon','Vampire','Werewolf']
 const roles=['Spellblade','Mage','Rogue','Cleric','Warrior','Alchemist','Druid','Summoner','Monk']

@@ -23,15 +23,14 @@
 !/docs/assets/battle-guard.webp
 !/docs/assets/battle-sword-contact.webp
 !/docs/assets/battle-wand-release.webp
-!/docs/assets/court.webp
 !/docs/assets/dragon-breath.webp
 !/docs/assets/dunlin.webp
 !/docs/assets/east-clash.webp
 !/docs/assets/exploration.webp
-!/docs/assets/ford.webp
 !/docs/assets/guild-hud.webp
 !/docs/assets/human.webp
 !/docs/assets/league-market.webp
+!/docs/assets/market-controls.svg
 !/docs/assets/planet.webp
 !/docs/assets/portrait-cobalt.webp
 !/docs/assets/portrait-demon.webp
@@ -81,8 +80,6 @@
 !/docs/assets/prior-werewolf.webp
 !/docs/assets/proof-classroom.webp
 !/docs/assets/proof-equipment.webp
-!/docs/assets/proof-ford.mp4
-!/docs/assets/proof-ford.webp
 !/docs/assets/proof-guard.mp4
 !/docs/assets/proof-guard.webp
 !/docs/assets/proof-impact.mp4
@@ -90,7 +87,6 @@
 !/docs/assets/proof-lesson.mp4
 !/docs/assets/proof-lesson.webp
 !/docs/assets/proof-man.webp
-!/docs/assets/proof-river.webp
 !/docs/assets/proof-three-man.mp4
 !/docs/assets/proof-three-man.webp
 !/docs/assets/proof-three-woman.mp4
@@ -169,13 +165,10 @@
 !/docs/assets/stage-werewolf-man.webp
 !/docs/assets/stage-werewolf.mp4
 !/docs/assets/stage-werewolf.webp
-!/docs/assets/study-crossing.webp
 !/docs/assets/study-dunlin.webp
 !/docs/assets/study-people.webp
 !/docs/assets/study-wilds.webp
 !/docs/assets/sunset.webp
-!/docs/assets/trailer.en.vtt
-!/docs/assets/web.mp4
 !/docs/assets/world-atlas.webp
 !/docs/chronicle.js
 !/docs/codex.js

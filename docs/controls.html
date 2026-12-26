@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Widow’s Cut · Controller guide · War of the Hollow Throne</title>
-<meta name="description" content="Compare Xbox-style controls, invite a local companion, learn combat combinations and run a food counter in War of the Hollow Throne.">
+<title>Controls · War of the Hollow Throne</title>
+<meta name="description" content="Find the Xbox, keyboard, mouse and touch controls for the Market Roads region. Compare the actions for all twelve starting classes.">
 <link rel="icon" href="mark.svg">
 <link rel="canonical" href="https://telico760.github.io/EngineerQuest-Website/controls.html">
-<meta property="og:title" content="Widow’s Cut · Controller guide">
-<meta property="og:description" content="An illustrated field guide to riding, combat and evenings by the cookpot in Avarren.">
-<meta property="og:image" content="https://telico760.github.io/EngineerQuest-Website/assets/guide-controls.webp">
-<meta property="og:image:alt" content="The in-game controller menu showing the standard Xbox layout.">
+<meta property="og:title" content="Field guide · War of the Hollow Throne">
+<meta property="og:description" content="Take a trade order, explore the valley and find the right controls for your class.">
+<meta property="og:image" content="https://telico760.github.io/EngineerQuest-Website/assets/league-market.webp">
+<meta property="og:image:alt" content="A traveler approaches a covered market stall.">
 <link rel="stylesheet" href="realm.css">
 <link rel="stylesheet" href="controls.css">
 <script defer src="controls.js"></script>
@@ -19,176 +19,83 @@
 <a class="skip" href="#reference">Skip to the control tables</a>
 <header id="top"><nav aria-label="Field guide">
 <a class="brand" href="index.html"><img src="mark.svg" alt="">Engineer Quest</a>
-<div class="navlinks"><a href="#layouts">Layouts</a><a href="#reference">Button guide</a><a href="#provisions">Camp &amp; trade</a><a href="#settings">Settings</a></div>
-<a class="archive" href="index.html#journal">Studio journal ↗</a>
+<div class="navlinks"><a href="#layouts">Controller</a><a href="#reference">Controls</a><a href="#combat">Class actions</a><a href="#atlas">Atlas</a></div>
+<a class="archive" href="index.html">Return to Avarren ↗</a>
 </nav></header>
 <main>
-<section id="layouts" aria-labelledby="guide-title">
-<div class="cover">
-<div class="intro">
-<div class="kicker decorated">Widow’s Cut <i></i> Travel prototype</div>
-<h1 id="guide-title">Controller <br>guide</h1>
-<p id="layout-note" aria-live="polite">Keep your thumb on the camera stick. Use the right bumper and trigger to attack.</p>
-<div class="selector" role="group" aria-label="Preview an Xbox-style layout" hidden>
-<button type="button" aria-pressed="true" data-layout="standard">Standard</button>
-<button type="button" aria-pressed="false" data-layout="alternate">Alternate</button>
-</div>
-<noscript><p><a class="link" href="assets/guide-controls-alt.webp">View the Alternate layout ↗</a></p></noscript>
-<dl class="legend">
-<div><dt>Interact</dt><dd><kbd data-binding="interact">X</kbd></dd></div>
-<div><dt>Light attack</dt><dd><kbd data-binding="light">RB</kbd></dd></div>
-<div><dt>Class skill</dt><dd><kbd data-binding="skill">Y</kbd></dd></div>
-<div><dt>Heavy attack</dt><dd><kbd data-binding="heavy">RT</kbd></dd></div>
-</dl>
-</div>
-<figure class="diagram">
-<a href="assets/guide-controls.webp" class="screen" target="_blank" rel="noopener" data-full>
-<img src="assets/guide-controls.webp" width="1280" height="720" fetchpriority="high" alt="Standard controller layout in Godot. All assignments are listed in the button guide below." id="layout-image">
-</a>
-<figcaption class="bar fine"><span>In-game menu · <span data-name>Standard</span></span><a href="assets/guide-controls.webp" target="_blank" rel="noopener" data-full>Full size ↗</a></figcaption>
+<section id="layouts" class="wrap">
+<div class="kicker">War of the Hollow Throne　/　Field guide</div>
+<h1>Controls</h1>
+<p>These are the default bindings for the Market Roads playtest. Pick a class to see which attacks and abilities go with each button.</p>
+<figure>
+<a href="assets/market-controls.svg" target="_blank" rel="noopener"><img src="assets/market-controls.svg" width="1152" height="486" alt="Xbox controller with stick and button assignments. The complete bindings are listed below."></a>
+<figcaption class="bar fine"><span>Xbox layout · LS and RS are the left and right sticks</span><a href="assets/market-controls.svg" target="_blank" rel="noopener">Full size ↗</a></figcaption>
 </figure>
-</div>
-<p class="wrap fine notice"><strong>War of the Hollow Throne</strong> is in development. This preview changes the guide only. To change your controls in the game, open <b>Menu → Controller settings</b>.</p>
+<div class="shortcuts"><a href="#reference">Movement ↓</a><a href="#combat">Class actions ↓</a><a href="#atlas">Atlas ↓</a></div>
 </section>
-<section class="shade" id="reference">
-<div class="wrap section">
-<div class="kicker">I　/　Controls by activity</div>
-<h2>From road to ring</h2>
-<div class="toolbar">
-<div class="contexts" role="group" aria-label="Choose an activity" hidden>
-<button type="button" data-context="road" aria-pressed="true">Travel</button>
-<button type="button" data-context="battle" aria-pressed="false">Combat</button>
-<button type="button" data-context="camp" aria-pressed="false">Camp</button>
-<button type="button" data-context="menus" aria-pressed="false">Menus</button>
-</div>
-<a href="#layouts" class="link"><span data-name>Standard</span> layout ↑</a>
-</div>
-<div id="road" class="activity">
-<div class="tip">
-<h3>Find Maud at the arch</h3>
-<p>Head north from the first pair of braziers. When the prompt appears, press <kbd data-binding="interact">X</kbd> to talk. The gate lies farther up the road, with Mirror Tarn on your right.</p>
-<p>For a longer ride, look for a ribbon at the milepost. Take your horse along the western trail and watch for the lamps.</p>
-<h3>Travel together</h3>
-<p>Outside combat and races, choose <b>Pause → Local companion</b>. The guest presses <b>Menu</b> on their controller. The leader can use another controller or a keyboard and mouse.</p>
-<p>The guest rides with D-pad down and regroups with <kbd data-binding="interact">X</kbd>. Travel farther than 78 m apart and the guest returns automatically.</p>
-<p>Split-screen gives way to the leader’s view during fights. The guest rejoins afterward. The leader handles quests, trading and saves. No guest save is created.</p>
-</div>
+<div class="shade"><section class="wrap section" id="reference">
+<div class="kicker">I　/　Travel</div>
+<h2>On the road</h2>
+<p>Hold a direction when you dodge. Move forward to roll or step to the side to evade.</p>
+<div class="bindings" tabindex="0" role="region" aria-label="Travel controls">
 <table>
-<caption class="sr-only">Travel controls</caption>
-<thead><tr><th scope="col">Action</th><th scope="col">Controller</th><th scope="col">Keyboard &amp; mouse</th></tr></thead>
+<thead><tr><th scope="col">Action</th><th scope="col">Xbox</th><th scope="col">Keyboard &amp; mouse</th><th scope="col">Touch</th></tr></thead>
 <tbody>
-<tr><th scope="row">Move</th><td>Left stick</td><td>W A S D</td></tr>
-<tr><th scope="row">Look around</th><td>Right stick</td><td>Move mouse</td></tr>
-<tr><th scope="row">Sprint</th><td>Click left stick</td><td>Hold Shift</td></tr>
-<tr><th scope="row">Jump</th><td><kbd>A</kbd></td><td>Space</td></tr>
-<tr><th scope="row">Talk or gather</th><td><kbd data-binding="interact">X</kbd></td><td>E</td></tr>
-<tr><th scope="row">Mount or dismount</th><td>D-pad down</td><td>V</td></tr>
-<tr><th scope="row">Guest regroup</th><td><kbd data-binding="interact">X</kbd></td><td>Guest controller only</td></tr>
-<tr><th scope="row">Map</th><td>View</td><td>M</td></tr>
-<tr><th scope="row">Journal</th><td>D-pad left</td><td>J</td></tr>
+<tr><th scope="row">Move</th><td>Left stick</td><td>W A S D</td><td>Left pad</td></tr>
+<tr><th scope="row">Run</th><td>Hold X or press and hold LS</td><td>Hold Shift</td><td>Push to edge</td></tr>
+<tr><th scope="row">Look</th><td>Right stick</td><td>Move mouse</td><td>Drag on right</td></tr>
+<tr><th scope="row">Zoom</th><td>D-pad up or down</td><td>Wheel</td><td>Pinch on right</td></tr>
+<tr><th scope="row">Jump</th><td>A</td><td>Space</td><td>Jump</td></tr>
+<tr><th scope="row">Roll or evade</th><td>Click RS + direction</td><td>C + direction</td><td>Dodge</td></tr>
+<tr><th scope="row">Talk, read or gather</th><td>B</td><td>E</td><td>Prompt</td></tr>
+<tr><th scope="row">Drink tonic</th><td>D-pad left</td><td>H</td><td>Tonic</td></tr>
+<tr><th scope="row">Open journal</th><td>View or D-pad right</td><td>J or Tab</td><td>Journal</td></tr>
+<tr><th scope="row">Open map</th><td>View, then A</td><td>M</td><td>Journal, then Map</td></tr>
+<tr><th scope="row">Inventory</th><td>Menu, then Inventory</td><td>I</td><td>Pause, then Inventory</td></tr>
+<tr><th scope="row">Pause</th><td>Menu (Start)</td><td>Escape</td><td>Pause or Back</td></tr>
+</tbody>
+</table>
+</div>
+</section></div>
+<section class="wrap section" id="combat">
+<div class="kicker">II　/　Combat</div>
+<h2>Class actions</h2>
+<p>Try switching from Warrior to Mage. Your shield guard becomes a fireball, and your strike becomes a bolt of magic.</p>
+<label id="chooser" hidden>Starting class <select id="class-pick"></select></label>
+<div class="bindings" tabindex="0" role="region" aria-label="Combat controls">
+<table>
+<thead><tr><th scope="col">Action</th><th scope="col">Xbox</th><th scope="col">Keyboard &amp; mouse</th><th scope="col">Ability / touch</th></tr></thead>
+<tbody aria-live="polite">
+<tr><th scope="row">Primary</th><td>RB</td><td>Left click or F</td><td class="skill">Strike</td></tr>
+<tr><th scope="row">Secondary</th><td>LB</td><td>Right click or G</td><td class="skill">Guard</td></tr>
+<tr><th scope="row">Technique</th><td>Y</td><td>Q</td><td class="skill">Shield Bash</td></tr>
+</tbody>
+</table>
+</div>
+<p class="fine">The <a href="index.html#origins">hero builder ↗</a> also explores ideas for future classes. This guide covers the twelve starting classes in the playtest.</p>
+</section>
+<section id="atlas" class="shade"><div class="wrap section">
+<div class="kicker">III　/　The atlas</div>
+<h2>Find the market</h2>
+<p>Press View, then A to open your map. On a keyboard, press M. Use the map cursor to inspect a point along the road.</p>
+<figure>
+<a href="assets/world-atlas.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/world-atlas.webp" width="1680" height="946" alt="The Market Roads atlas showing roads, towns and the map key."></a>
+<figcaption class="bar fine"><span>Market Roads · Playtest capture</span><a href="assets/world-atlas.webp" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+</figure>
+<div class="bindings" tabindex="0" role="region" aria-label="Atlas controls">
+<table>
+<thead><tr><th scope="col">On the map</th><th scope="col">Xbox</th><th scope="col">Keyboard</th></tr></thead>
+<tbody>
+<tr><th scope="row">Zoom out or in</th><td>LB or RB</td><td>− or +</td></tr>
+<tr><th scope="row">Cycle points</th><td>X or Y</td><td>Q or E</td></tr>
+<tr><th scope="row">Move map cursor</th><td>D-pad in cursor mode</td><td>W A S D</td></tr>
+<tr><th scope="row">Select point</th><td>A in cursor mode</td><td>Enter in cursor mode</td></tr>
+<tr><th scope="row">Leave cursor mode</th><td>B</td><td>Escape</td></tr>
 </tbody></table>
 </div>
-<div id="battle" class="activity">
-<div class="tip">
-<h3>Take the western path</h3>
-<p>The Oathring is an optional fight. Leave the saddle and approach on foot. Watch the enemy’s windup. Raise your guard just before impact to parry, or evade to the side.</p>
-<p>Your class changes the weapon and skill. A Warrior carries a sword and uses Rampart. A Mage channels Starfall through a staff. Check <b>Menu → Field guide</b> for your own kit.</p>
-<h3>Time your heavy attack</h3>
-<p><b>Ground slam</b> · Jump with <kbd>A</kbd>, then press <kbd data-binding="heavy">RT</kbd> near the top of the jump. On a keyboard, press Space then F.</p>
-<p><b>Finisher</b> · Chain two light strikes into a heavy attack on the ground. Press <kbd data-binding="light">RB</kbd> → <kbd data-binding="light">RB</kbd> → <kbd data-binding="heavy">RT</kbd>. With a mouse, click twice with the left button, then press F.</p>
-</div>
-<table>
-<caption class="sr-only">Combat controls</caption>
-<thead><tr><th scope="col">Action</th><th scope="col">Controller</th><th scope="col">Keyboard &amp; mouse</th></tr></thead>
-<tbody>
-<tr><th scope="row">Light attack</th><td><kbd data-binding="light">RB</kbd></td><td>Left click</td></tr>
-<tr><th scope="row">Heavy attack</th><td><kbd data-binding="heavy">RT</kbd></td><td>F</td></tr>
-<tr><th scope="row">Class skill</th><td><kbd data-binding="skill">Y</kbd></td><td>R</td></tr>
-<tr><th scope="row">Guard or parry</th><td><kbd>LB</kbd></td><td>Q</td></tr>
-<tr><th scope="row">Focus or aim</th><td><kbd>LT</kbd></td><td>Right click</td></tr>
-<tr><th scope="row">Lock on or release</th><td>Click right stick</td><td>Tab</td></tr>
-<tr><th scope="row">Evade</th><td><kbd>B</kbd></td><td>Ctrl</td></tr>
-<tr><th scope="row">Drink a tonic</th><td>D-pad up</td><td>H</td></tr>
-</tbody></table>
-</div>
-<div id="camp" class="activity">
-<div class="tip">
-<h3>Take your time at the pier</h3>
-<p>Choose <b>Cast a line</b> and watch the gold bar. Reel as soon as you get a bite for an extra trout. You can wait longer and still bring home a fish.</p>
-<p>Prefer an untimed catch? Choose <b>Cast with automatic reel</b>. The catch goes straight into your satchel.</p>
-<a class="link" href="#provisions">Cook your first meal ↓</a>
-</div>
-<table>
-<caption class="sr-only">Gathering and crafting controls</caption>
-<thead><tr><th scope="col">Action</th><th scope="col">Controller</th><th scope="col">Keyboard &amp; mouse</th></tr></thead>
-<tbody>
-<tr><th scope="row">Gather or use a station</th><td><kbd data-binding="interact">X</kbd></td><td>E</td></tr>
-<tr><th scope="row">Open satchel</th><td>D-pad right</td><td>I</td></tr>
-<tr><th scope="row">Choose an item</th><td>D-pad</td><td>Arrow keys</td></tr>
-<tr><th scope="row">Confirm or reel</th><td><kbd>A</kbd></td><td>Enter</td></tr>
-<tr><th scope="row">Back</th><td><kbd>B</kbd></td><td>Esc</td></tr>
-</tbody></table>
-</div>
-<div id="menus" class="activity">
-<div class="tip">
-<h3>Follow a marker</h3>
-<p>Open the map with <b>View</b>. Browse destinations with the bumpers, then select <b>Track</b>. An arrow and a distance lead you back to your chosen place.</p>
-<p>Press <kbd>B</kbd> to step back through crafting pages. On the road the same button evades.</p>
-</div>
-<table>
-<caption class="sr-only">Menus and map controls</caption>
-<thead><tr><th scope="col">Action</th><th scope="col">Controller</th><th scope="col">Keyboard &amp; mouse</th></tr></thead>
-<tbody>
-<tr><th scope="row">Pause</th><td>Menu</td><td>Esc</td></tr>
-<tr><th scope="row">Navigate</th><td>D-pad</td><td>Arrow keys</td></tr>
-<tr><th scope="row">Confirm</th><td><kbd>A</kbd></td><td>Enter</td></tr>
-<tr><th scope="row">Back</th><td><kbd>B</kbd></td><td>Esc</td></tr>
-<tr><th scope="row">Browse map stops</th><td>LB / RB</td><td>Q / E</td></tr>
-<tr><th scope="row">Adjust stick settings</th><td>LB / RB</td><td>− / +</td></tr>
-</tbody></table>
-</div>
-</div>
-</section>
-<section class="wrap section" id="provisions">
-<div class="kicker">II　/　The ridge road</div>
-<h2>Supper at Widow’s Cut</h2>
-<p>There’s enough willow beside the road to pitch a tent. What you do with the last of the sage depends on how far you mean to travel.</p>
-<div class="spread">
-<div>
-<figure><a href="assets/guide-cookpot.webp" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="720" src="assets/guide-cookpot.webp" alt="The cookpot menu offers trout stew or a healing tonic."></a><figcaption class="fine">Ridge camp · In-game cooking menu</figcaption></figure>
-<h3>Keep the fire going</h3>
-<p>Collect two wood from the logs near the start. Past the arch, gather sage and pitch camp at the cookpot on the left. Cross the road to fish at Mirror Tarn.</p>
-<p>One trout and one sage make a stew that adds 15 maximum health for five minutes. Two sage make a tonic that restores up to 42 health.</p>
-</div>
-<div>
-<figure><a href="assets/guide-market.webp" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="720" src="assets/guide-market.webp" alt="Cydda’s menu at the North Gate offers to buy and sell supplies."></a><figcaption class="fine">North Gate · In-game trading menu</figcaption></figure>
-<h3>Trade for better gear</h3>
-<p>Sell spare trout to Cydda beneath the striped awning. Spend the copper on supplies or take it back to the workbench to improve your class weapon and armor.</p>
-<p>Wood and ore strengthen a weapon. Use hides in place of ore for armor. Both can reach rank three.</p>
-<details><summary>Run Hearth &amp; Ladle with Cydda</summary><p>After helping Cydda, invest 8 copper in one permanent fitting for your food counter. The iron stove adds 3 copper to two-stew orders. The apothecary shelf pays the same bonus on orders with a tonic.</p><p>Take up to three orders. Each locks in a price. Check the satchel, cook what’s needed, then deliver at the stall. Each delivery brings a fresh request. Three deliveries earn Known and seven earn Trusted, raising the price of future orders.</p></details>
-</div></div>
-</section>
-<section id="settings" class="shade">
-<div class="wrap chapter">
-<div><div class="kicker">III　/　Settings</div>
-<h2>Set your pace</h2>
-<p>Choose <b>Controller settings</b> from the pause menu. Select <b>Save and return</b> to keep your changes for other travelers on this device.</p></div>
-<div>
-<details open><summary>Change your layout</summary><p>Press A on Layout. Standard uses RB and RT for attacks, X for interaction and Y for skills. Alternate moves attacks to X and Y, interaction to RB and skills to RT.</p></details>
-<details><summary>Stop stick drift</summary><p>If your traveler walks when you release the stick, increase Move dead zone a little. If the view wanders, adjust Look dead zone. Use LB to lower a value and RB to raise it.</p></details>
-<details><summary>Adjust sprint, camera and vibration</summary><p>Use Sprint to switch between clicking once and holding the left stick. Adjust Look speed for finer aiming or turn on Invert Y. Vibration depends on your controller, driver and connection.</p></details>
-<details><summary>Try the touch controls</summary><p>The landscape prototype uses a virtual stick on the left. Drag past the edge of the circle to run. Swipe an open area on the right to look around. Tap Use to gather, Ride to mount or Pack to check your supplies. Touch support is experimental.</p></details>
-<details><summary>Picture and sound</summary><p>Open <b>Pause → Picture and sound</b>. The frame counter and adaptive scale are off by default. The counter shows frame rate, frame time and 3D resolution over two seconds. Adaptive scale lowers 3D resolution during sustained slowdowns while keeping text sharp.</p><p>Choose Eclipse, Lantern night, Mountain rain or First light. Change volume in 10% steps. These settings last for the session.</p></details>
-<details><summary>Photo mode · In development</summary><p>While traveling solo, choose <b>Pause → Photo mode</b>. The option is unavailable during combat, races, split-screen travel and touch play.</p><p>Orbit with the right stick. Push the left stick sideways to change height or vertically to zoom. Adjust the lens with LB or RB. Press Y for the sky, X to hide the guide, A to save a local PNG and B to leave. These buttons stay the same in both layouts.</p><p>With a mouse and keyboard, move the mouse to orbit, scroll to zoom and use W or S for height. The bracket keys adjust the lens. T changes the sky, H hides the guide, Enter saves and Esc returns. Leaving restores the original sky.</p></details>
-<details><summary>Start over</summary><p>Choose Restore defaults, then Save and return. This resets controller preferences and leaves your traveler’s progress intact.</p></details>
-</div></div>
-</section>
-<section class="wrap section" id="status">
-<div class="kicker">Prototype status</div><h2>Under development</h2>
-<p>This early build supports solo play and optional local split-screen travel. Two views add rendering work. The goal is 60 FPS on Steam Deck, laptops with integrated graphics, midrange desktops, phones and tablets. Performance and physical controller support still need testing on each device.</p>
-<p>Player-hosted online play and a persistent shared world remain planned. There is no public build or release date.</p>
-<a class="link" href="index.html#world">Explore Avarren →</a>
-</section>
+<p class="fine">Touch inputs describe the on-screen controls. Frame rate and device compatibility still need testing.</p>
+</div></section>
 </main>
 <footer class="wrap"><a class="brand" href="index.html"><img src="mark.svg" alt="">Engineer Quest</a><span>War of the Hollow Throne</span><a href="#top">Back to top ↑</a></footer>
-</body></html>
+</body>
+</html>
