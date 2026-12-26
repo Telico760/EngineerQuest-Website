@@ -3,64 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Engineer Quest · War of the Hollow Throne</title>
-<meta name="description" content="Explore Avarren, a proposed fantasy world for Engineer Quest. Meet three warring powers, choose a hero’s path and see the opening storyboard.">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="realm.css">
-<script defer src="codex.js"></script><script defer src="realm.js"></script>
-
+<title>War of the Hollow Throne · Engineer Quest</title>
+<meta name="description" content="An open-world dark fantasy MMORPG in development. Watch the concept trailer, discover Avarren’s 18 peoples and imagine your own hero.">
+<link rel="icon" href="mark.svg">
 <link rel="canonical" href="https://telico760.github.io/EngineerQuest-Website/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://telico760.github.io/EngineerQuest-Website/">
-<meta property="og:title" content="Engineer Quest · War of the Hollow Throne">
-<meta property="og:description" content="Explore Avarren, a proposed fantasy world for Engineer Quest. Meet three warring powers, choose a hero’s path and see the opening storyboard.">
-<meta property="og:image" content="https://telico760.github.io/EngineerQuest-Website/assets/avarren-realm.webp">
-<meta property="og:image:alt" content="Avarren, a mountain kingdom in War of the Hollow Throne">
+<meta property="og:title" content="War of the Hollow Throne · Engineer Quest">
+<meta property="og:description" content="The knight at the gate died defending this school. In his eyes, he still is. Enter Avarren and meet its people.">
+<meta property="og:image" content="https://telico760.github.io/EngineerQuest-Website/assets/avarren-throne.webp">
+<meta property="og:image:alt" content="An empty throne overlooks the mountains of Avarren.">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="realm.css">
+<script defer src="codex.js"></script><script defer src="realm.js"></script>
 </head>
 <body>
 <a class="skip" href="#story">Skip to story</a>
-<header><nav><a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a><div><a href="#war">Factions</a><a href="#origins">Heroes</a><a href="#guilds">Guilds</a><a href="#board">Storyboard</a><a href="#journal">Journal</a></div><a href="archive.html" class="archive">Playtest archive ↗</a></nav></header>
-<main id="top">
-<section class="hero">
-<img src="assets/avarren-realm.webp" alt="Two adventurers look out over the castle of Valcrest and a dragon circling the ruined frontier." fetchpriority="high">
-<div class="wrap"><div class="kicker">Engineer Quest　 /　 World reveal</div>
-<h1>War of the<br>Hollow Throne</h1>
-<p>An army of the dead is climbing out of a buried capital. Three powers are racing to decide who gets to command it.</p>
-<div class="cta"><a href="#origins" class="primary">Explore your hero</a><a href="#story">Read the story ↓</a></div></div>
-<a class="credit" href="assets/avarren-realm.webp">Valcrest　 /　 Concept art ↗</a>
+<header id="top"><nav aria-label="Main">
+<a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a>
+<div class="navlinks"><a href="#story">Story</a><a href="#war">Factions</a><a href="#races">Races</a><a href="#origins">Hero builder</a><a href="#guilds">Guilds</a><a href="#world">World</a><a href="#journal">Journal</a></div>
+<a class="archive" href="archive.html">Playtest archive ↗</a>
+</nav></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<img class="hero-art" width="1921" height="819" src="assets/avarren-throne.webp" alt="An unworn crown rests on an empty throne beneath a chain of bells." fetchpriority="high">
+<div class="wrap">
+<div class="kicker decorated">Open-world MMORPG <i></i> In development</div>
+<h1 id="title">War of the<br>Hollow Throne</h1>
+<p>Sixty years ago, King Malrec fell.<br>Tonight, the dead march on Argent Academy.</p>
+<div class="cta"><a id="play" href="assets/avarren-film.mp4" class="primary" aria-haspopup="dialog"><span aria-hidden="true">▶</span> Watch concept trailer</a><a class="ghost" href="#origins">Create a hero <span aria-hidden="true">→</span></a></div>
+</div>
+<a class="credit" href="assets/avarren-throne.webp">The Hollow Throne · Concept art ↗</a>
 </section>
-<div class="notice">Story &amp; art proposal　 ·　 In development　 ·　 No playable update</div>
+<dialog id="cinema" aria-labelledby="film-title">
+<div class="bar"><h2 id="film-title">War of the Hollow Throne</h2><button type="button" id="close" aria-label="Close trailer">Close ×</button></div>
+<video id="film" controls playsinline preload="none" poster="assets/avarren-poster.jpg">
+<source src="assets/avarren-film.mp4" type="video/mp4">
+<track kind="captions" label="English" srclang="en" src="assets/avarren-film.en.vtt" default>
+</video>
+<div class="bar fine"><span>Concept film · 36 seconds · Original score and illustrated scenes</span><a href="assets/avarren-film.mp4">Open film ↗</a></div>
+</dialog>
 <section id="story" class="wrap chapter">
-<div><div class="kicker">I　 /　 The second summons</div><h2>Sixty years ago,<br>the heroes won.</h2></div>
-<div><p>Heroes summoned from Earth fought beside the people of Avarren. As King Malrec fell, he dragged his city underground. Thousands went with him.</p>
-<p>Tonight, a commuter steps through a golden doorway into the Argent Academy. A local apprentice sees a lost brother marching outside its walls. The school is under siege, and the knight leading the attack died defending it.</p>
-<a class="link" href="#board">See how the two stories meet →</a></div>
+<div class="head"><div class="kicker">I　/　The second summons</div>
+<h2>The knight at the gate died defending this school.</h2>
+<p class="lead">In his eyes, he still is.</p>
+<a class="link" href="#board">See how the two heroes meet ↓</a>
+</div>
+<div class="text"><div><h3>A soldier’s last winter</h3><p>The first dead soldiers carried medicine across Frostspine Pass in a storm. Their families expected them home by spring. King Malrec kept them marching. He had learned that an oath of service could outlive the soldier who made it. He tore the hearthstones from his subjects’ homes and built a throne that could command their dead.</p></div>
+<div><h3>The first summons</h3><p>When Malrec attacked Argent Academy, the mages of Avarren called for help. Strangers from Earth answered. Together they defeated him. As he fell, Malrec dragged his capital, Harrowmere, under the mountain with thousands still inside. The victors sealed the stairs and left a spell to call for help again if the dead ever climbed out.</p></div>
+<div><h3>Warm stone under snow</h3><p>Last winter, miners at Cinder Gate found a paved street warm enough to melt the snow. Three powers sent armies to hold the way into Harrowmere. The first battle took place in a bakery. Its cellar was the only dry way through.</p></div>
+<div><h3>An orange on the platform</h3><p>Tonight the seal breaks. On Earth, a train stops and an orange rolls up a wall of golden light. In Greymantle, an apprentice at Argent Academy catches the fruit before the first passenger stumbles through. Begin on either side of that doorway.</p></div>
+<div><h3>The guest at the gate</h3><p>The dead are already at the school. Their commander, Sir Jorren Pike, died here sixty years ago. His orders still say to defend the gate. Now they name the newcomers as invaders. A local student recognizes a missing brother in his ranks. Behind you, families in the hall need a way out.</p></div>
+<details><summary>Read the timeline</summary><ol><li><b>Before the Fall</b> · A city of hearths<p>Every household in Harrowmere once had a vote. Families carried their kitchen stools to the council hall.</p></li>
+<li><b>Year 0</b> · The Fall<p>Allies from Earth and Avarren defeat Malrec. Harrowmere sinks beneath Frostspine Pass.</p></li>
+<li><b>Year 17</b> · The peace fractures<p>The victors disagree over whether the dead should be allowed to fight, laid to rest or protected while rescuers search the buried city.</p></li>
+<li><b>Year 59</b> · Cinder Gate<p>Miners uncover the old road. Three armies converge on a single mountain pass.</p></li>
+<li><b>Year 60</b> · The second summons<p>The seal fails. The dead lay siege to Greymantle, and Argent Academy calls to Earth again.</p></li></ol></details>
+</div>
 </section>
-<section class="dark" id="war"><a href="assets/avarren-banners.webp"><img class="panorama" loading="lazy" alt="At Frostspine Pass an Orc, a Human and a Cobalt fight beneath the stag, wolf and crescent." src="assets/avarren-banners.webp"></a>
-<div class="wrap section"><div class="kicker">II　 /　 The war for Avarren</div><h2>Three claims to a kingdom</h2>
-<div id="houses"></div><p class="fine">Each banner welcomes every race and profession. Enlistment changes your orders, allies and access to the front.</p></div></section>
-<section id="origins" class="wrap section"><div class="kicker">III　 /　 Character concepts</div>
-<h2>Who answers the summons?</h2><p>Try a combination from the story proposal. Choose your own allegiance, whether you’re a newcomer or a native of Avarren.</p>
-<div class="builder"><form id="build" onsubmit="return false">
+<section id="war" class="shade">
+<a href="assets/avarren-banners.webp"><img class="panorama" loading="lazy" width="1774" height="887" src="assets/avarren-banners.webp" alt="Three rival armies clash under stag, wolf and crescent at Frostspine Pass."></a>
+<div class="wrap section"><div class="kicker">II　/　The war for Avarren</div>
+<h2>Three claims to a kingdom</h2><p>All three powers want an end to Malrec’s command. Only one wants to take his seat.</p>
+<div id="houses"><div class="house"><h3>Highcourt Dominion</h3><p>Valcrest wants a mortal ruler to hold the throne. Its border families rely on dead soldiers willing to stand another winter’s watch.</p><p class="price">What happens when a volunteer asks to go home and the emperor says no?</p></div>
+<div class="house"><h3>Thornbound Clans</h3><p>Briarhold wants the throne broken and every stolen hearthstone returned. Families would be free to bury their dead.</p><p class="price">Who takes the watch when the first blizzard cuts off the border villages?</p></div>
+<div class="house"><h3>Vesper Conclave</h3><p>Starfall’s mages want to bind the throne while rescuers search the buried streets. They believe people are still alive below.</p><p class="price">How many years of their own lives will the custodians have to give?</p></div></div>
+<p class="fine">Every banner welcomes every race and profession. Enlistment changes your orders, allies and access to the front.</p></div>
+</section>
+<section id="races" class="wrap section">
+<div class="kicker">III　/　Character atelier</div><h2>The peoples of Avarren</h2>
+<p>Choose a race to compare outfits from four angles. The original Human design pairs a short green skirt and gold trim with a matching tunic. Your race carries into the hero builder.</p>
+<div class="atelier">
+<div class="chooser">
+<div class="bar"><h3 id="lineage">Human</h3><span id="folio">01 / 18</span></div>
+<p id="heritage"></p>
+<div id="people" role="group" aria-label="Select a race"></div>
+<div class="bar"><button id="prev" type="button">← Previous</button><button id="next" type="button">Next →</button></div>
+<a href="#origins" class="link">Build this hero ↓</a>
+</div>
+<figure>
+<div id="outfits" role="group" aria-label="Wardrobe study">
+<button type="button" data-set="atelier" aria-pressed="true">Original outfits</button>
+<button type="button" data-set="art" aria-pressed="false">Travel outfits</button>
+<button type="button" data-set="scout" aria-pressed="false">Scout kit</button>
+<button type="button" data-set="regalia" aria-pressed="false" hidden>Underwear study</button>
+</div>
+<a href="assets/atelier-human.webp" id="enlarge" target="_blank" rel="noopener"><img id="plate" loading="lazy" src="assets/atelier-human.webp" alt="Human adult woman and man, costume study from four angles"></a>
+<figcaption class="bar fine"><span id="fig-label" aria-live="polite"></span><a id="zoom" target="_blank" rel="noopener" href="assets/atelier-human.webp">Full size ↗</a></figcaption>
+</figure>
+</div>
+<p class="fine">AI-generated adult character concepts for Blender. Nine races have original outfit sheets. All 18 have travel outfits and a women’s scout kit. Eight also have an optional underwear study. Costume details can vary between views. <a href="archive.html#fitting">Explore the original fitting room ↗</a></p>
+</section>
+<section id="origins" class="shade"><div class="wrap section">
+<div class="kicker">IV　/　Hero builder</div><h2>Who answers the summons?</h2>
+<p>Arrive from Earth or grow up in Avarren. Every race can choose any banner, class and specialization.</p>
+<div class="builder"><form id="build">
 <label class="full">Origin<select id="from"><option value="summoned">Summoned from Earth</option><option value="native">Born in Avarren</option></select></label>
 <label>Race<select id="race"></select></label><label>Faction<select id="side"></select></label>
 <label>Class<select id="job"></select></label><label>Subclass<select id="path"></select></label>
-<button type="button" id="roll">Try another hero　 ↻</button><button type="button" id="share">Copy this path</button><small role="status" id="copied"></small>
-</form><div id="result" aria-live="polite"></div></div>
-<p class="fine">18 races · 20 classes · 40 subclasses · 3 factions · 2 origins. Each path combines authored story fragments. Choices here create a preview, never a game save.</p>
-</section>
-<section id="guilds" class="dark chapter"><a href="assets/avarren-guild.webp"><img src="assets/avarren-guild.webp" loading="lazy" alt="A Kitsune bard bargains with a Goblin trader in a crowded guildhall."></a>
-<div><div class="kicker">IV　 /　 The guilds</div><h2>A living between wars</h2><p>At Greymantle’s guild tables, enemies still need one another. Pick a trade to see a proposal for your first day.</p>
-<label>Guild<select id="guild"><option>Adventurers’ Guild</option><option>Mercers’ Guild</option><option>Forge Union</option><option>Healers’ Chapter</option><option>Veiled Archive</option></select></label>
-<p id="task" aria-live="polite"></p><div class="purse"><b>12 copper</b> to a silver　 ·　 <b>20 silver</b> to a gold</div><p class="fine">One silver from a supervised outing could buy broth for 3 copper and a bunk for 6, with 3 left for breakfast.</p></div></section>
-<section class="wrap section" id="board"><div class="kicker">V　 /　 Visual development</div><h2>Two sides of a doorway</h2>
-<p>From a railway platform to an academy of magic. This opening study follows one possible pair of heroes before the fighting reaches the gates.</p>
-<a href="assets/avarren-origins.webp"><img class="sheet" src="assets/avarren-origins.webp" alt="Six-panel concept storyboard of a commuter from Earth meeting a local Elf at the Argent Academy." loading="lazy"></a>
-<p class="fine">AI-generated concept art and storyboard. Select any illustration to view it at full size. These are visual targets for discussion.</p></section>
-<section id="journal" class="dark"><div class="wrap section"><div class="kicker">VI　 /　 Development journal</div><h2>From the studio</h2>
-<article><time datetime="2026-12-22">22 Dec 2026</time><div><h3>War of the Hollow Throne</h3><p>New story and world design. The writing pass covers three possible endings, 15 quest givers, 15 adversaries and 10 merchants. The character explorer and opening storyboard are ready for review.</p></div></article>
-<article><span>Next review</span><div><h3>From academy to mountain pass</h3><p>Compare the two openings, the siege at Greymantle and the cost of reaching the buried city. Check that every faction has a solo route. Shared choices for two local players are still a design proposal.</p></div></article>
-<article><span>Longer term</span><div><h3>Playing together</h3><p>Cross-platform play, a shared online world and larger regions remain research goals. There is no announced release date or public build.</p></div></article>
-<article><time datetime="2026-12-21">21 Dec 2026</time><div><h3>Previous development archive</h3><p>Earlier character studies, the old trailer and Playtest 13 remain available as historical material. Their story and footage predate Avarren.</p><a class="link" href="archive.html#updates">Earlier development log →</a>　<a class="link" href="archive.html#fitting">Character archive →</a></div></article>
+<button type="button" id="roll">Try another hero</button><button type="button" id="share">Copy this path</button><small role="status" id="copied"></small>
+</form><div><div id="result" aria-live="polite"></div><a href="#races" class="link">View race artwork ↑</a></div></div>
+<p class="fine">18 races · 20 classes · 40 subclasses · 3 factions · 2 origins. This preview combines authored story fragments. It does not create a game save.</p>
 </div></section>
-</main><footer class="wrap"><a href="#top">Engineer Quest　 ↑</a><a href="archive.html#roadmap">Historical roadmap ↗</a></footer></body></html>
+<section id="guilds" class="chapter">
+<a href="assets/avarren-guild.webp"><img loading="lazy" width="1672" height="941" src="assets/avarren-guild.webp" alt="A Kitsune bard bargains with a Goblin trader in a crowded guildhall."></a>
+<div><div class="kicker">V　/　Greymantle</div><h2>A living between wars</h2>
+<p>At Greymantle’s guild tables, enemies still need one another. Pick a trade to see how a day’s work might begin.</p>
+<label>Guild<select id="guild"><option>Adventurers’ Guild</option><option>Mercers’ Guild</option><option>Forge Union</option><option>Healers’ Chapter</option><option>Veiled Archive</option></select></label>
+<p id="task" aria-live="polite"></p>
+<div class="purse">12 copper to a silver　·　20 silver to a gold</div>
+<p class="fine">A silver buys a bunk for six copper, a bowl of broth for three and breakfast with the change.</p></div>
+</section>
+<section id="world" class="shade">
+<a href="assets/avarren-realm.webp"><img class="panorama" loading="lazy" width="1881" height="836" src="assets/avarren-realm.webp" alt="Two travelers look toward the castle of Valcrest and a dragon above the mountains."></a>
+<div class="wrap section"><div class="kicker">VI　/　An open world in development</div>
+<h2>The road beyond the academy</h2>
+<p>The first terrain study covers roughly 30 × 32 km of Appalachian mountain country. A fictional route through Widow’s Cut explores a much smaller part of it. The ambition is to connect valleys, inland seas and distant coasts across a world inspired by Earth.</p>
+<div class="lore"><div><h3>Places along the road</h3><details><summary>Greymantle</summary><p>An independent city hosts three rival embassies and five guilds. A silver buys a bunk, broth and breakfast. Tonight, an empty bed is harder to find than a silver.</p></details>
+<details><summary>Argent Academy</summary><p>Greymantle’s academy trains travelers of every allegiance. Students pull the doors off their hinges to carry the wounded through its violet gallery.</p></details>
+<details><summary>Widow’s Cut</summary><p>Take the ridge road north from Greymantle’s guild market to the academy quarter. Keep Mirror Tarn on your right. Maud the courier needs a sealed letter carried as far as the North Gate.</p></details>
+<details><summary>Frostspine Pass</summary><p>Three armies depend on a single forge at Cinder Gate. Something has begun to drink the heat from its fires.</p></details>
+<details><summary>Harrowmere</summary><p>The buried capital still obeys the last orders given in its streets. A baker sets out fresh loaves every dawn. No one has come to collect them in sixty years.</p></details></div><div><h3>Letters and field notes</h3><details><summary>A coat for Evin</summary><blockquote>“Leave the buttons loose. I know what the tenant saw on the road, but until I see my brother with my own eyes, I won’t have you fastening up his burial coat.”</blockquote><p class="byline">Note tucked in a dye-house sewing basket</p></details>
+<details><summary>The second column</summary><blockquote>“Counted thirty walking down to the market. Thirty arrived. Thirty-one names on the paper. The extra one is my father’s. I helped carry his coffin.”</blockquote><p class="byline">Maud, courier on the Argent road</p></details>
+<details><summary>A place at the table</summary><blockquote>“There is a fellow with no breath sitting by the hearth. He has paid for the seat and asked for nothing but a game of cards. Anyone who wants him gone can first settle his daughter’s tab.”</blockquote><p class="byline">Innkeeper in Greymantle</p></details>
+<details><summary>First words</summary><blockquote>“Sura taught us the word for bread by passing a loaf around. By the time we got to the word for tomorrow there was half of it left. She wrapped it in a cloth and put it away.”</blockquote><p class="byline">A drawing in the margin of an academy journal</p></details></div></div>
+</div></section>
+<section id="board" class="wrap chapter">
+<div><div class="kicker">VII　/　Opening storyboard</div><h2>Two sides of a doorway</h2>
+<p>A commuter reaches for an orange on a railway platform. In Avarren, an apprentice opens a book. The light at the center of both scenes is the same door.</p>
+<p class="fine">The six illustrated panels follow one possible Human and Elf pair. These are development concepts.</p>
+<a class="link" href="assets/avarren-origins.webp">Open full storyboard ↗</a></div>
+<a href="assets/avarren-origins.webp"><img loading="lazy" width="1536" height="1024" src="assets/avarren-origins.webp" alt="Six-panel concept storyboard of a commuter from Earth meeting a local Elf at Argent Academy."></a>
+</section>
+<section id="journal" class="shade"><div class="wrap section"><div class="kicker">VIII　/　Development journal</div>
+<h2>From the studio</h2>
+<article><time datetime="2026-12-26">26 Dec 2026</time><div><h3>Avarren takes shape</h3><p>The new concept trailer, four-view character studies and revised opening explore a dark fantasy MMORPG. A prototype tests the courier road through Widow’s Cut. The trailer uses illustrated scenes and an original score. There is no public playtest or release date.</p><a class="link" href="assets/avarren-film.mp4">Watch the film ↗</a></div></article>
+<article><span>Multiplayer plans</span><div><h3>Gather a party</h3><p>The goal is a complete solo path, local two-player split-screen, online games hosted by players and, eventually, a persistent shared world. Multiplayer features remain in planning.</p></div></article>
+<article><span>World plans</span><div><h3>Run an inn or hire a crew</h3><p>We want communities to host fairs and races, operate businesses and set up trade routes. Horses and carriages would connect the mountain towns. Sailing ships would carry goods between ports. A local notice-board experiment is a first step toward player-authored mods.</p></div></article>
+<article><time datetime="2026-12-22">22 Dec 2026</time><div><h3>The first look at Avarren</h3><p>The opening storyboard introduced the two origins, three banners and a way to share a hero preview.</p></div></article>
+<article><time datetime="2026-12-21">21 Dec 2026</time><div><h3>Earlier playtests</h3><p>Playtest 13, the earlier trailer and equipment studies belong to a previous setting. Their footage remains available in the archive.</p><a class="link" href="archive.html#updates">Development archive ↗</a>　<a class="link" href="archive.html#fitting">Character archive ↗</a></div></article>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">Engineer Quest</a><span>War of the Hollow Throne</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
