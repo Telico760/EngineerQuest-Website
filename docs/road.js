@@ -114,7 +114,8 @@ function show(view){
   const concept = byId('art')
   concept.hidden = !art
   if(art){
-    concept.href = 'assets/lineage/art-'+art+'.webp'
+    const first = ['human','elf','dwarf','cobalt','orc','goblin','demon','vampire','werewolf']
+    concept.href = 'assets/'+(first.includes(art)?'atelier-':'lineage/art-')+art+'.webp'
     concept.textContent = art[0].toUpperCase()+art.slice(1)+' concept art ↗'
   }
   byId('share').href = '?view='+id+'#compare'

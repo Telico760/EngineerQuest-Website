@@ -185,6 +185,7 @@
 !/docs/assets/avarren-poster.jpg
 !/docs/assets/lineage/
 !/docs/assets/lineage/*.webp
+/docs/assets/lineage/art-human.webp
 !/docs/controls.html
 !/docs/controls.css
 !/docs/controls.js
