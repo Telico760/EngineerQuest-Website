@@ -1,22 +1,30 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Art archive · War of the Hollow Throne</title>
 <meta name="description" content="See the 36 playable faces of Avarren, visit Shipwright Row in The Last Window and compare early concept art with character studies.">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="archive-update.css"><script defer src="chronicle.js"></script><script defer src="site.js"></script></head>
-<body><a class="skip" href="#portraits">Skip to the portraits</a>
-<header id="top"><nav><a class="brand" href="index.html"><img src="mark.svg" alt="">Engineer Quest</a><div class="links"><a href="index.html">Avarren</a><a href="#fitting">Outfits</a><a href="#roadmap">Roadmap</a><a href="#gallery">Gallery</a><a href="controls.html">Controls</a></div><a class="latest" href="#updates">Field notes</a></nav></header>
-<main>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="archive-update.css"><script defer src="chronicle.js"></script><script defer src="site.js"></script><link rel="stylesheet" href="portal.css"><script defer src="portal.js"></script></head>
+<body class="supplement">
+<div class="eq"><a class="eq-skip" href="#content">Skip to content</a>
+<header class="eq-bar" id="top">
+  <nav class="eq-nav" aria-label="Main">
+    <a class="eq-brand" href="index.html"><img width="36" height="42" alt="" src="mark.svg">Engineer Quest</a>
+    <button class="eq-menu" type="button" aria-controls="eq-links" aria-expanded="false" hidden><svg aria-hidden="true" class="eq-icon" viewBox="0 0 24 24" stroke-width="1.6" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg> Menu</button>
+    <div class="eq-links" id="eq-links"><a href="index.html">Games</a><a href="3d.html">3D game</a><a href="2d.html">2D game</a><a href="avarren.html">World guide</a><a href="journal.html">Journal</a><a href="archive.html" aria-current="page">Art archive</a></div>
+  </nav>
+</header>
+<div class="eq-index" role="navigation" aria-label="On this page"><div class="eq-limit"><a href="#portraits">Portraits</a><a href="#fitting">Fitting room</a><a href="#studies">Studies</a><a href="#updates">Field notes</a><a href="#roadmap">Historical roadmap</a><a href="#gallery">Gallery</a></div></div></div>
+<main id="content">
 <section class="hero" id="game" aria-label="War of the Hollow Throne">
 <img id="key" src="assets/study-dunlin.webp" fetchpriority="high" alt="A student looking across the valley towards Dunlin Academy">
 <div class="wrap"><div class="heroText">
 <div class="over line">War of the Hollow Throne</div>
 <h1>Art archive</h1>
-<p>Meet the eighteen peoples of Avarren. Follow the white heron down to Shipwright Row in the latest playtest.</p>
+<p>Compare concept art and earlier 3D playtests. Explore the character studies, fitting room and development history.</p>
 <div class="ctas"><a class="gold" href="#portraits">Portraits</a><a class="outline" href="#gallery">Playtest gallery</a></div></div>
 <div class="slideRow"><div id="slides" aria-label="Concept art selection"></div><span id="credit" aria-live="polite">Concept art &nbsp; / &nbsp; Dunlin from the ridge</span></div></div></section>
 <section class="wrap" id="portraits" aria-labelledby="portrait-title">
  <div class="over line">Character study &nbsp; · &nbsp; The Last Window</div>
  <h2 id="portrait-title">Faces of Avarren</h2>
- <p>Pick a lineage to compare the concept art with the faces in the game. Open either image for a closer look.</p>
+ <p>Pick a lineage to compare earlier concepts with portraits from The Last Window. Open either image for a closer look.</p>
  <div class="portrait-wall">
   <figure>
    <a id="pair-art-full" href="assets/atelier-human.webp" target="_blank" rel="noopener">
@@ -61,7 +69,7 @@
  <div id="quarters" aria-label="Match a turn angle"><button data-frame="0">Front</button><button data-frame="12">Left</button><button data-frame="24">Back</button><button data-frame="36">Right</button></div>
  <a id="open-sheet" target="_blank" rel="noopener">Full concept sheet</a></div>
  <p id="wear-note"></p>
- <p class="art-caption">The paired sheets are AI-generated costume concepts. Each pair shares one reference portrait from the valley. Select an angle to pause the turn and match it to the sketch. <a href="index.html#races">See all 18 lineages ↗</a></p>
+ <p class="art-caption">The paired sheets are AI-generated costume concepts. Each pair shares one reference portrait from the valley. Select an angle to pause the turn and match it to the sketch. <a href="avarren.html#races">See all 18 lineages ↗</a></p>
 </section>
 <section id="studies" class="wrap">
  <div class="over line">Earlier studio journal &nbsp; · &nbsp; 21 December 2026</div>
@@ -81,8 +89,8 @@
  <div class="versus"><figure><figcaption>Market Roads &nbsp; / &nbsp; Training hit</figcaption><img alt="Sword striking a practice target" loading="lazy" src="assets/battle-sword-contact.webp"></figure><figure><figcaption>Blender &nbsp; / &nbsp; Creature effect</figcaption><div id="impact-slot"></div></figure></div>
  </details>
  </section>
-<section id="updates" class="band"><div class="wrap"><div class="over line">Development log</div><h2>Field notes</h2><p>Read the latest dispatch from the coast or look back at the first market route.</p><div id="history"></div></div></section>
-<section class="wrap" id="roadmap"><div class="over line">What’s next</div><h2>Development roadmap</h2><p>The private Linux build supports solo play. Browse what you can try today, the art studies and the plans for shared worlds.</p>
+<section id="updates" class="band"><div class="wrap"><div class="over line">Development log</div><h2>Field notes</h2><p>Read earlier notes on the academy, the coast and the market route.</p><div id="history"></div></div></section>
+<section class="wrap" id="roadmap"><div class="over line">Historical plans</div><h2>Development roadmap</h2><p>This historical roadmap predates the two local co-op playtests. <a href="journal.html#plans">Current plans →</a></p>
 <div class="toolbar"><div id="filters"></div><input type="search" id="search" placeholder="Search the roadmap" aria-label="Search the roadmap"></div>
 <div aria-live="polite" id="count"></div><div id="work"></div><div class="experiment"><div><div class="over line">Interactive design study</div><h3>How rivers shape a world</h3><p>Turn a fictional planet, follow its watersheds and see where mountains divide the flow. This experiment explores continental scale outside the playable region.</p><a class="outline" href="planet.html" target="_blank" rel="noopener">Explore the globe</a></div><img src="assets/planet.webp" alt="Preview of the experimental globe" loading="lazy"></div></section>
 <section id="gallery" class="band"><div class="wrap"><div class="over line">Field notes</div><h2>The realm in pictures</h2>

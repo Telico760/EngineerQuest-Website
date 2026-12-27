@@ -1,5 +1,5 @@
 'use strict'
-const {races,classes,fronts}=window.AVARREN
+
 const get=id=>document.getElementById(id)
 const el=(tag,text,style)=>{
   const node=document.createElement(tag)
@@ -11,6 +11,8 @@ if(['#fitting','#roadmap','#updates','#gallery','#studies','#game','#violence'].
   location.replace('archive.html'+location.hash)
 }
 
+if (get('build')) {
+const {races,classes,fronts}=window.AVARREN
 // Keep source order intact. Shared paths are numeric references to these arrays.
 const ids=['from','race','side','job','path']
 const selected=id=>get(id).selectedIndex
@@ -42,7 +44,6 @@ let shownRace=''
 const outfits=Array.from(get('outfits').querySelectorAll('button'))
 const descriptions={
   atelier:'Original outfits · Woman and man · Four views each',
-  art:'Travel outfits · Woman and man · Four views each',
   scout:'Woman · Scout kit · Four views',
   regalia:'Woman · Optional underwear study · Four views'
 }
@@ -60,7 +61,7 @@ function chooseRace(i){
 function gallery(){
   const i=selected('race'), race=races[i], slug=race.name.toLowerCase()
   if(shownRace!==slug){
-    outfit=originals.has(slug)?'atelier':'art'
+    outfit=originals.has(slug)?'atelier':'scout'
     shownRace=slug
   }
   buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
@@ -122,6 +123,8 @@ get('guild').onchange=()=>get('task').textContent=trades[selected('guild')]
 get('guild').onchange()
 show()
 
+}
+
 const cinema=get('cinema'),film=get('film')
 const movies={
   game:['The Last Window','assets/last-window/pier.webp','In-game footage · 36 seconds · Edited with game audio'],
@@ -156,6 +159,7 @@ get('close').onclick=()=>cinema.close()
 cinema.onclick=event=>{if(event.target===cinema)cinema.close()}
 cinema.onclose=()=>film.pause()
 
+if(get('places')){
 const places={
   pier:['Shipwright Row','A traveler walks along the lamp-lit pier toward a winch beside a sailing ship.'],
   cart:['Greywind Mill','A freight wagon under the sign of a white heron stands in the rain.'],
@@ -211,3 +215,5 @@ for(const button of viewButtons){
 }
 const restView=new URLSearchParams(location.search).get('view')
 for(const button of viewButtons)if(button.dataset.rest===restView)button.click()
+
+}
