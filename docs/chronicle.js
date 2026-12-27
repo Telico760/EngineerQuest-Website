@@ -9,6 +9,9 @@ window.CHRONICLE = {
     ["last-window/city","Inside Dunlin Academy"]
   ],
   milestones: [
+    ["ROAD", "26 Dec 2026", "On the road", "road/horse-after",
+      "Walk out through the south doors and meet Rowan. The new field display tracks your next objective, supplies and class actions. You can change your destination without leaving the Atlas.",
+      "At Greywind Mill, ask Ida about a letter in the flour. The Bread Below follows a delivery across Avarren. See the Ranger and Monk in motion and compare the 24 playable specializations."],
     ["FIELD", "26 Dec 2026", "In the field", "fieldbook/dwarf-studio-after",
       "The beard on a dwarf once slipped sideways when he raised his shield. Look at the braid in the fitting room and on the road. Compare every male portrait, then visit Mirror Tarn and the practice court.",
       "These are staged views of the private playtest. The archive gallery keeps the earlier portraits from The Last Window."],

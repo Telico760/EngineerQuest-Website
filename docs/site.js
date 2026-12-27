@@ -33,9 +33,14 @@ choices('#slides',studies.map(g=>g[1]),i=>{let [src,alt]=studies[i];$('#key').sr
 for(const [id,date,title,src,...notes] of milestones){
  let d=el('details'),s=el('summary'),a=el('article'),t=el('div')
  d.id='entry-'+id;d.open=id===milestones[0][0]
- s.append(el('time',date),el('span',title),el('small',['WINDOW','REST','FIELD'].includes(id)?'Playtest':/^P\d/.test(id)?'Playtest '+id.slice(1):id.startsWith('ART')?'Art study':'Archive'))
+ s.append(el('time',date),el('span',title),el('small',['WINDOW','REST','FIELD','ROAD'].includes(id)?'Playtest':/^P\d/.test(id)?'Playtest '+id.slice(1):id.startsWith('ART')?'Art study':'Archive'))
  if(src)a.append(photo(src,title+' development study'))
  for(const n of notes)t.append(el('p',n))
+ if(id==='ROAD'){
+   const link=el('a','Compare the journey →')
+   link.href='road.html'
+   t.append(link)
+ }
  if(id==='FIELD'){
    const link=el('a','Compare the two builds →')
    link.href='fieldbook.html'
