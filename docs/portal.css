@@ -416,3 +416,52 @@ html:has(.eq-dialog[open]){overflow:hidden}
   .eq .eq-bar:has(.eq-menu[hidden]) .eq-links{position:static;width:100%;padding:0 0 10px;box-shadow:none}
   .eq .eq-bar:has(.eq-menu[hidden]) .eq-links a{padding:10px 0}
 }
+
+/* The Drowned Vow • private playtest journal and public expedition guide */
+.eq.journal #drowned-vow{border-bottom:1px solid var(--rule)}
+.eq.journal #vow-news{font-size:clamp(30px,2.6vw,45px);text-wrap:balance}
+.eq.edition-2d .eq-intro h1{font-size:clamp(44px,5.44vw,96px)}
+.eq-vow{background:linear-gradient(105deg,#0e191c,#0a1115 75%);border-bottom:1px solid var(--rule)}
+.eq-roads{display:grid;grid-template-columns:1fr 1.07fr;align-items:start;gap:8%;padding-block:var(--space)}
+.eq .eq-roads h2{font-size:clamp(33px,3.38vw,55px);text-wrap:balance}
+.eq-road-intro p{margin:15px 0}
+.eq-road-intro strong,.eq-itinerary details[open] summary{color:var(--ivory)}
+.eq-itinerary{border-bottom:1px solid var(--rule)}
+.eq-itinerary details{border-top:1px solid var(--rule)}
+.eq :is(.eq-itinerary,.eq-inputs) summary{display:flex;align-items:center;gap:14px;padding:20px 0;list-style:none;cursor:pointer;color:var(--gold)}
+.eq :is(.eq-itinerary,.eq-inputs) summary:after{content:"+";margin-left:auto;font:400 24px/1 var(--sans);color:var(--gold)}
+.eq :is(.eq-itinerary,.eq-inputs) details[open]>summary:after{content:"−"}
+.eq :is(.eq-itinerary,.eq-inputs) summary:hover{color:var(--ivory)}
+.eq .eq-itinerary summary{font:400 clamp(22px,2vw,34px)/1.2 var(--serif)}
+.eq-road-id{flex:none;width:34px;color:var(--gold);font:500 17px/1 var(--display);text-align:center}
+.eq-itinerary details>div{padding:0 12px 25px 48px;max-width:56ch}
+.eq .eq-itinerary p{margin:0}
+.eq .eq-itinerary h3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 15px;margin:18px 0 7px;font:600 14px/1.4 var(--sans);letter-spacing:.12em;color:var(--gold);text-transform:uppercase}
+.eq-itinerary h3 span{color:var(--muted);font-weight:500;letter-spacing:.06em}
+.eq-inputs{border-top:1px solid var(--rule);padding-block:var(--space)}
+.eq .eq-inputs .eq-keys{margin-top:32px;border-bottom:1px solid var(--rule)}
+.eq-inputs summary{font-weight:600}
+.eq-inputs table{max-width:840px;margin-bottom:24px}
+.eq-inputs th{color:var(--ivory);font-weight:500}
+.eq .eq-testing{max-width:78ch;margin:25px 0 0;color:var(--muted);font-size:1rem}
+.eq-testing a{color:var(--gold);display:inline-block;padding-block:8px}
+@media(max-width:850px){
+ .eq-roads{grid-template-columns:1fr;gap:26px}
+ .eq-itinerary details>div{max-width:70ch}
+ .eq.edition-2d .eq-intro h1{font-size:clamp(26px,8.1vw,51px)}
+}
+@media(max-width:500px){
+ .eq.edition-2d .eq-status{gap:5px 10px;font-size:.685rem;letter-spacing:.055em}
+ .eq .eq-itinerary summary{gap:10px;padding:17px 0}
+ .eq .eq-road-id{width:25px;font-size:15px}
+ .eq-itinerary details>div{padding:0 0 22px 35px}
+ .eq-inputs table{font-size:.94rem;table-layout:fixed}
+ .eq-inputs :is(th,td){overflow-wrap:anywhere;vertical-align:top}
+ .eq-inputs th:first-child{width:39%}
+}
+@media(max-width:359px){
+ .eq.edition-2d .eq-status{flex-direction:column;gap:4px}
+ .eq.edition-2d .eq-status i{display:none}
+ .eq.edition-2d .eq-status a{min-height:34px}
+ .eq.edition-2d .eq-intro h1 .eq-rubric{letter-spacing:.07em;font-size:11px}
+}
