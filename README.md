@@ -9,6 +9,8 @@ Two action RPGs share the world of Avarren. The public website hosts gameplay tr
 | [War of the Hollow Throne](https://telico760.github.io/EngineerQuest-Website/3d.html) | 1–2 with automatic split-screen | 3D campaign, 18 lineages, 12 classes and 24 subclasses | [42 seconds](https://telico760.github.io/EngineerQuest-Website/3d.html#trailer) |
 | [The Sunken Roads](https://telico760.github.io/EngineerQuest-Website/2d.html) | 1–4 on one screen | 2.5D playtest 0.4, a connected road, two side dungeons and Night Vigils | [A Bed of Thorns · 38 seconds](https://telico760.github.io/EngineerQuest-Website/2d.html#trailer) |
 
+[Player 2 in a browser](https://telico760.github.io/EngineerQuest-Website/journal.html#invite-a-friend) covers the private two-player streaming test. We verified both games on a single PC and checked the empty invitation page online separately. Cross-network gameplay is pending. Do not publish temporary join links, QR codes or personal session details here.
+
 [Playtest 0.4](https://telico760.github.io/EngineerQuest-Website/journal.html#sunken-roads) extends The Drowned Vow with two dungeon branches, a return journey, area weather, original music and updated combat. The footage and gallery cover the opening chapter in 0.2.
 
 [What comes next](https://telico760.github.io/EngineerQuest-Website/journal.html#plans) covers planned features. No release date has been announced.
