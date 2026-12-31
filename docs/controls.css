@@ -60,6 +60,10 @@ figcaption.fine{font-size:.79rem}
 table{table-layout:auto}
 td,th{font-size:.81rem;padding:.88em .25em}
 th{overflow-wrap:anywhere}
+/* Keep short controller labels intact on a phone. Allow ordinary cells to
+   wrap between words so both players' bindings stay on screen together. */
+#local th{overflow-wrap:normal}
+#local thead th{white-space:nowrap}
 .navlinks{gap:11px;white-space:normal}
 nav{column-gap:6px}
 .shortcuts{column-gap:1.1em;font-size:.85rem}

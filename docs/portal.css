@@ -215,6 +215,19 @@ html:has(.eq-dialog[open]){overflow:hidden}
 .eq-index>div{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 31px;padding:9px 0}
 .eq-index a{min-height:42px;display:inline-flex;align-items:center;color:var(--gold);font-size:1rem}
 .eq-index a:hover{color:var(--ivory)}
+/* The two meeting points link to the game guides. Stack them on narrow screens
+   so each image, game name and destination stays in one large touch target. */
+.eq-meet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 5%;margin-top:2rem}
+.eq-meet a{display:flex;align-items:center;gap:clamp(14px,1.8vw,28px);padding:12px 0;border-block:1px solid var(--rule);color:var(--ivory);font:400 clamp(20px,1.8vw,28px)/1.3 var(--serif)}
+.eq .eq-meet img{width:clamp(82px,27%,150px);flex-shrink:0}
+.eq-meet small{display:block;color:var(--muted);font:500 1rem/1.35 var(--sans);margin-bottom:.24rem}
+.eq-meet [aria-hidden],.eq-meet a:hover,.eq-meet a:focus-visible{color:var(--gold)}
+@media (max-width:800px){
+  .eq-meet{grid-template-columns:1fr;gap:0}
+  .eq-meet a+a{border-top:0}
+  .eq-meet small{font-size:.9rem}
+}
+
 .eq:is(.avarren,.journal) :is(.wrap,.chapter,.section,.dispatch,.routes,.house,.lore,.builder,.text) p{margin:13px 0}
 .eq:is(.avarren,.journal) :is(.section,.chapter) h2{font:500 clamp(33px,3.5vw,58px)/1.16 var(--display);letter-spacing:-.035em;margin:.29em 0 .5em}
 .eq:is(.avarren,.journal) .link,.eq:is(.avarren,.journal) .fine a{color:var(--gold)}
@@ -445,6 +458,9 @@ html:has(.eq-dialog[open]){overflow:hidden}
 .eq-inputs th{color:var(--ivory);font-weight:500}
 .eq .eq-testing{max-width:78ch;margin:25px 0 0;color:var(--muted);font-size:1rem}
 .eq-testing a{color:var(--gold);display:inline-block;padding-block:8px}
+/* Give the invitation guide a separate line and a comfortable touch target. */
+.eq-field .eq-testing a{display:block;width:fit-content;min-height:44px}
+.eq-field .eq-testing a:hover{color:var(--ivory)}
 @media(max-width:850px){
  .eq-roads{grid-template-columns:1fr;gap:26px}
  .eq-itinerary details>div{max-width:70ch}
